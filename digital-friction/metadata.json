@@ -45,6 +45,13 @@
     },
     {
       "@type": "DataDownload",
+      "name": "manifest-review.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/manifest-review.csv",
+      "sha256": "f81736de9ee29c1cc4af34685026d02cfa74e9b8dea6bd9de60c2d95c977b83a",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
       "name": "pages.csv",
       "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/pages.csv",
       "sha256": "3f3453a0fc267b48cd4ccaa95093d02b727251a00d1e219c58f0b33c5bf38c3a",
@@ -55,6 +62,13 @@
       "name": "queries.csv",
       "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/queries.csv",
       "sha256": "dc122cb4c0482b219116b165310ec2fa0e49f788d39bcc2647a41ad6a8e1ee2f",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "whatsapp-review.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/whatsapp-review.csv",
+      "sha256": "e0cbf3092b40fbaa3c73d2a0b13b6af6affd89e28f47b9e7c4c0c993c8d946f5",
       "encodingFormat": "text/csv"
     }
   ]

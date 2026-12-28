@@ -61,3 +61,36 @@ Run `python breakdowns.py` in this folder. The tables overlap. All counts descri
 | 3 | 45 |
 
 Link types counted here are telephone, email and WhatsApp.
+
+## App wording by query group within each market
+
+| Market | Food and grocery hits | Pages | Other hits | Other pages |
+|---|---|---|---|---|
+| AE | 6 | 18 | 7 | 82 |
+| KW | 1 | 8 | 3 | 42 |
+| LB | 9 | 31 | 5 | 161 |
+| QA | 2 | 10 | 2 | 40 |
+| SA | 6 | 19 | 9 | 81 |
+
+## Additional checks on the same Lebanon hosts
+
+| WhatsApp link syntax | Hosts |
+|---|---|
+| message code | 2 |
+| number | 121 |
+| share only | 1 |
+
+| Manifest result | Files |
+|---|---|
+| HTTP 302 | 1 |
+| object | 34 |
+| outside host | 1 |
+
+| Display | Nonempty start_url | Objects |
+|---|---|---|
+| browser | 0 | 2 |
+| browser | 1 | 7 |
+| standalone | 0 | 5 |
+| standalone | 1 | 20 |
+
+See [review rules and exceptions](REVIEW.md).

@@ -30,3 +30,5 @@ Read the [methodology](METHODOLOGY.md) and [dataset metadata](metadata.json). Th
 Run `python digital-friction/verify.py` from the repository root with Python 3.11 or later.
 
 [Reproducible market and sector comparisons](BREAKDOWNS.md) · [Guest checkout evidence notes](POLICY-NOTES.md)
+
+[Follow-up checks and exceptions](REVIEW.md) explain which matches were policy statements, software examples or sharing links.

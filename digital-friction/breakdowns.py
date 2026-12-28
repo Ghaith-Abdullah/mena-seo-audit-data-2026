@@ -40,3 +40,25 @@ table(['Sector','Hosts','Store','Manifest','Both','WhatsApp alone','Cash entry',
 print('## Direct links per Lebanon landing page\n')
 table(['Number of link types','Hosts'],[[n,sum(sum(int(x[k]) for k in ['phone','email','whatsapp'])==n for x in html.values())] for n in range(4)])
 print('Link types counted here are telephone, email and WhatsApp.')
+print('\n## App wording by query group within each market\n')
+rows=[]
+for market in sorted({r['market'] for r in combined}):
+    row=[market]
+    for food in (True,False):
+        g=[r for r in combined if r['market']==market and (r['sector'] in ('food','grocery'))==food]
+        row.extend([count(g,'app'),len(g)])
+    rows.append(row)
+table(['Market','Food and grocery hits','Pages','Other hits','Other pages'],rows)
+from collections import Counter
+print('## Additional checks on the same Lebanon hosts\n')
+wa=load('whatsapp-review')
+w=Counter(r['link_type'] for r in wa)
+table(['WhatsApp link syntax','Hosts'],sorted(w.items()))
+man=load('manifest-review')
+table(['Manifest result','Files'],sorted(Counter(r['outcome'] for r in man).items()))
+table(['Display','Nonempty start_url','Objects'],[[a,b,c] for (a,b),c in sorted(Counter((r['display'],r['start_url']) for r in man if r['outcome']=='object').items())])
+assert {r['id'] for r in man}=={k for k,v in html.items() if int(v['manifest'])}
+assert {r['id'] for r in wa}=={k for k,v in html.items() if int(v['whatsapp'])}
+assert w=={'number':121,'message code':2,'share only':1}
+assert len(man)==36 and len(wa)==124
+print('See [review rules and exceptions](REVIEW.md).')
