@@ -28,3 +28,5 @@ Read the [methodology](METHODOLOGY.md) and [dataset metadata](metadata.json). Th
 * [Payment gateway calculator](tools/gateway.html) and [app calculator](tools/app.html). Choose Download raw file and open locally. No network connection needed. Figures 2, 3 and 7 use hypothetical costs.
 
 Run `python digital-friction/verify.py` from the repository root with Python 3.11 or later.
+
+[Reproducible market and sector comparisons](BREAKDOWNS.md) · [Guest checkout evidence notes](POLICY-NOTES.md)

@@ -29,3 +29,6 @@ for r,n in zip(articles,[0,2,4,7,9,11,14]):
 print('Digital friction: 500 hosts, 492 extracts, 200 HTML records, 78 additional pages, seven dates verified.')
 for r in articles:
  assert r["coverAlt"] and (p/"covers"/r["cover"].split("/")[-1]).is_file()
+import subprocess, sys
+tables = subprocess.check_output([sys.executable, '-X', 'utf8', str(p/'breakdowns.py')], text=True, encoding='utf8')
+assert tables == (p/'BREAKDOWNS.md').read_text(encoding='utf8')
