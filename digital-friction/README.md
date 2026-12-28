@@ -8,15 +8,15 @@ We selected 500 hostnames from searches in five markets. We could compare text o
 
 Scheduled on [Ghaith Blog](https://blog.ghayth-abdallah.com/) at 09:00 Beirut time (07:00 UTC). These dates describe the schedule. They do not confirm that a page is live. See [machine-readable dates](schedule.json).
 
-| Part | Scheduled publication | Article | Chart |
+| Part | Scheduled publication | Article | Cover and chart |
 |---|---|---|---|
-| 1 | 2026-12-30 | Where can a customer get stuck? A 500-site study of Lebanon and the Gulf | [Figure 1](figures/01.png) |
-| 2 | 2027-01-01 | Does your Lebanese store need a payment gateway? Run the numbers first | [Figure 2](figures/02.png) |
-| 3 | 2027-01-03 | Should you build a mobile app? Test the second visit first | [Figure 3](figures/03.png) |
-| 4 | 2027-01-06 | Guest checkout or forced registration? Test the forgotten password | [Figure 4](figures/04.png) |
-| 5 | 2027-01-08 | Cash on delivery or online payment? Show buyers the exceptions early | [Figure 5](figures/05.png) |
-| 6 | 2027-01-10 | PWA or native app? Start with a link that survives the handoff | [Figure 6](figures/06.png) |
-| 7 | 2027-01-13 | What does an unnecessary feature cost after launch? | [Figure 7](figures/07.png) |
+| 1 | 2026-12-30 | Where can a customer get stuck? A 500-site study of Lebanon and the Gulf | [Cover 1](covers/01.webp) · [Figure 1](figures/01.png) |
+| 2 | 2027-01-01 | Does your Lebanese store need a payment gateway? Run the numbers first | [Cover 2](covers/02.webp) · [Figure 2](figures/02.png) |
+| 3 | 2027-01-03 | Should you build a mobile app? Test the second visit first | [Cover 3](covers/03.webp) · [Figure 3](figures/03.png) |
+| 4 | 2027-01-06 | Guest checkout or forced registration? Test the forgotten password | [Cover 4](covers/04.webp) · [Figure 4](figures/04.png) |
+| 5 | 2027-01-08 | Cash on delivery or online payment? Show buyers the exceptions early | [Cover 5](covers/05.webp) · [Figure 5](figures/05.png) |
+| 6 | 2027-01-10 | PWA or native app? Start with a link that survives the handoff | [Cover 6](covers/06.webp) · [Figure 6](figures/06.png) |
+| 7 | 2027-01-13 | What does an unnecessary feature cost after launch? | [Cover 7](covers/07.webp) · [Figure 7](figures/07.png) |
 
 ## Evidence and tools
 
