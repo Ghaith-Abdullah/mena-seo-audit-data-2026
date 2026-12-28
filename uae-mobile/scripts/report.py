@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 from collections import Counter
-root=Path('repo/uae-mobile')
+root=Path(__file__).resolve().parents[1]/'data'
 def save(name,rows):
  with (root/name).open('w') as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)

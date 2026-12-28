@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://blog.ghayth-abdallah.com/blog/top-seo-experts-mena-technical-audit-illusion#dataset",
+  "name": "MENA agency and expert technical audit",
+  "identifier": "DO-MENA-2026-06-001",
+  "description": "26 named agency and individual records in three tiers. The original total of 28 remains unverified.",
+  "datePublished": "2026-06-21",
+  "creator": {
+    "@type": "Person",
+    "name": "Ghaith Abdullah",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Dynamic ORD"
+    }
+  },
+  "url": "https://github.com/Ghaith-Abdullah/mena-seo-audit-data-2026/tree/main/mena-agency-audit",
+  "subjectOf": {
+    "@type": "BlogPosting",
+    "url": "https://blog.ghayth-abdallah.com/blog/top-seo-experts-mena-technical-audit-illusion"
+  },
+  "license": "https://spdx.org/licenses/MIT.html",
+  "spatialCoverage": "Middle East and North Africa",
+  "measurementTechnique": "https://github.com/Ghaith-Abdullah/mena-seo-audit-data-2026/blob/main/mena-agency-audit/METHODOLOGY.md",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "seo_audit_raw_data.json",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/mena-agency-audit/data/seo_audit_raw_data.json",
+      "encodingFormat": "application/json",
+      "sha256": "cc501a80b12f63a8f788d98d0eee2d1059f71602939223e76d87b91249c844f8"
+    }
+  ]
+}

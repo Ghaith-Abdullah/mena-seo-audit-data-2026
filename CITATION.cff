@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the study identifier and article listed in studies.json when using individual results."
+type: dataset
+title: "MENA technical SEO studies"
+authors:
+  - family-names: Abdullah
+    given-names: Ghaith
+    affiliation: Dynamic ORD
+repository-code: "https://github.com/Ghaith-Abdullah/mena-seo-audit-data-2026"
+license: MIT

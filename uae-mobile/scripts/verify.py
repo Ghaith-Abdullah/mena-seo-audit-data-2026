@@ -1,7 +1,7 @@
 import csv,statistics
 from pathlib import Path
 from collections import Counter,defaultdict
-def read(n):return list(csv.DictReader((Path(__file__).parent/(n+'.csv')).open()))
+def read(n):return list(csv.DictReader((Path(__file__).resolve().parents[1]/'data'/(n+'.csv')).open()))
 obs=read('observations')
 a=defaultdict(list)
 for x in read('images'):a[x['id']].append(int(x['encoded_bytes']))

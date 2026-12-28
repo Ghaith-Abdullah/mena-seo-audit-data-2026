@@ -1,8 +1,8 @@
 from PIL import Image, ImageDraw, ImageFont
 import csv
 from pathlib import Path
-root=Path(__file__).parent
-rows=list(csv.DictReader((root/'observations.csv').open()))
+root=Path(__file__).resolve().parents[1]
+rows=list(csv.DictReader((root/'data'/'observations.csv').open()))
 ink='#102D40';teal='#006F6B';gold='#BB5829';muted='#456074'
 def text(x,y,s,size=30,c=ink,b=False):
  f=ImageFont.truetype('/usr/share/fonts/truetype/open-sans/OpenSans-'+('Bold' if b else 'Regular')+'.ttf',size)

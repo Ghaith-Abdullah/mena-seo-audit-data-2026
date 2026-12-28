@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://blog.ghayth-abdallah.com/blog/uae-mobile-seo-image-audit#dataset",
+  "name": "UAE mobile landing page image and contact study",
+  "identifier": "DO-UAE-2026-12-002",
+  "description": "171 UAE landing pages and 4,420 completed image transfers in a seven-second mobile replay with JavaScript disabled.",
+  "datePublished": "2026-12-28",
+  "creator": {
+    "@type": "Person",
+    "name": "Ghaith Abdullah",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Dynamic ORD"
+    }
+  },
+  "url": "https://github.com/Ghaith-Abdullah/mena-seo-audit-data-2026/tree/main/uae-mobile",
+  "subjectOf": {
+    "@type": "BlogPosting",
+    "url": "https://blog.ghayth-abdallah.com/blog/uae-mobile-seo-image-audit"
+  },
+  "license": "https://spdx.org/licenses/MIT.html",
+  "spatialCoverage": "United Arab Emirates",
+  "measurementTechnique": "https://github.com/Ghaith-Abdullah/mena-seo-audit-data-2026/blob/main/uae-mobile/METHODOLOGY.md",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "collection.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/uae-mobile/data/collection.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "dae63a64bfd33ee16f652af8f94b90c0909b707ea47dc95bef49170d8eb2fc8d"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "images.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/uae-mobile/data/images.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ef1a62a47c4bc9b9304a208aa3ed717aaf489355e3a5c86e5fc34c45da9c28f3"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "observations.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/uae-mobile/data/observations.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "bb951b485687eb252711a3e617e3035618ece872bccef456839f35fa6dd23c14"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "search.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/uae-mobile/data/search.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "72f4cff9c9c3ffa11e479fe1102ea6254ae3194dd959dab04fd9f376da1d0888"
+    }
+  ]
+}

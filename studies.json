@@ -1,0 +1,18 @@
+{
+  "studies": [
+    {
+      "id": "DO-MENA-2026-06-001",
+      "name": "MENA agency and expert technical audit",
+      "article": "https://blog.ghayth-abdallah.com/blog/top-seo-experts-mena-technical-audit-illusion",
+      "metadata": "mena-agency-audit/metadata.json",
+      "methodology": "mena-agency-audit/METHODOLOGY.md"
+    },
+    {
+      "id": "DO-UAE-2026-12-002",
+      "name": "UAE mobile landing page image and contact study",
+      "article": "https://blog.ghayth-abdallah.com/blog/uae-mobile-seo-image-audit",
+      "metadata": "uae-mobile/metadata.json",
+      "methodology": "uae-mobile/METHODOLOGY.md"
+    }
+  ]
+}

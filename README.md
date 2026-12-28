@@ -1,28 +1,18 @@
 # MENA technical SEO studies
 
-[December 2026 UAE mobile study](uae-mobile/README.md) covers 171 pages across four industries. The June agency dataset below remains a separate study.
+Ghaith Abdullah · Dynamic ORD · [Research blog](https://blog.ghayth-abdallah.com/)
 
-# June 2026 MENA & GCC SEO Agency Technical Audit Dataset
+Choose a study by its unit of analysis. The two samples answer different questions and have no shared denominator.
 
-This repository contains the raw, unedited JSON data from the comprehensive technical and Agentic Browsing (LLM) audit of the top-ranking SEO agencies and experts in the Middle East, MENA, and GCC regions.
+| Study and publication | What was measured | Published evidence |
+|---|---|---|
+| [June 2026 · MENA agency audit](mena-agency-audit/) · [Article](https://blog.ghayth-abdallah.com/blog/top-seo-experts-mena-technical-audit-illusion) | Technical checks on agencies and individual experts | 26 named records across three tiers. [Count discrepancy](mena-agency-audit/METHODOLOGY.md) |
+| [December 2026 · UAE mobile audit](uae-mobile/) · [Article](https://blog.ghayth-abdallah.com/blog/uae-mobile-seo-image-audit) | Image transfers and direct contact links in a mobile fallback test | 171 landing pages and 4,420 completed image transfers |
 
-## About the Data
+The June network payload figures cover a different set of resources from the December image totals. Do not combine them or treat them as a time series.
 
-We scraped the SERPs for the 28 top-ranking SEO agencies and individuals in the region and subjected them to automated audits using Google's Lighthouse and DOM analysis tools. 
+## Cite one study
 
-The audit measured:
-*   **Technical Performance:** Core Web Vitals, Largest Contentful Paint (LCP), and total network payloads.
-*   **Agentic Browsing Readiness:** Testing semantic HTML, accessibility trees, and DOM structure to see if modern LLMs (ChatGPT, Gemini, Perplexity) can crawl and ingest their data.
-*   **Ranking Sources:** Tracing the true source of their SERP presence (e.g., Parasite SEO, directories like Clutch/Upwork, and AI Overviews).
+Use the identifier and article link in its folder. [studies.json](studies.json) indexes the two datasets and their metadata. [CITATION.cff](CITATION.cff) describes the collection. The [MIT license](LICENSE) applies to the repository.
 
-## The Results
-The dataset exposes a 100% failure rate across the board for basic technical thresholds and Agentic Browsing readiness among the highest-ranking entities.
-
-For the full context, autopsy, and breakdown of these findings, read the complete article: 
-**[The Great SEO Illusion: Why MENA's "Top Experts" Fail Basic Audits](https://blog.ghayth-abdallah.com/)** *(Note: Ensure this links to your actual published post URL)*
-
-## Files Included
-*   `seo_audit_raw_data.json`: The complete dataset categorized into deep audit tiers, baseline health tiers, and individual expert tiers.
-
-## Usage
-This data is released under the MIT License. You are free to download, analyze, verify, and cite this dataset in your own research or publications.
+The [legacy JSON](seo_audit_raw_data.json) preserves the original June export for existing links. Its 28-entity total and overall pass rate cannot be verified from its rows. Use the [documented June records](mena-agency-audit/data/seo_audit_raw_data.json) for analysis. These files describe the same entities.
