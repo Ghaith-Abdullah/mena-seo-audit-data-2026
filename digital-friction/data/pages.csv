@@ -1,0 +1,201 @@
+id,market,sector,query,position,final,phone,email,whatsapp,store,manifest,cart,login,policy_pages,cash,card,guest,cash_landing
+LB001,LB,fashion,clothing fashion shop online Beirut Lebanon,1,https://safastyle.com/,0,1,0,0,0,0,1,0,1,0,0,1
+LB065,LB,electronics,electronics laptops store buy online Beirut Lebanon,1,https://bladetechlb.com/about/,1,1,1,0,0,1,1,0,1,0,0,1
+LB125,LB,home,furniture home decor online store Beirut Lebanon,1,https://www.homeanddeco.com/,1,1,1,0,0,0,1,2,1,1,0,0
+LB185,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,1,https://moustaphaallabban.com/pages/our-stores,0,0,0,0,0,1,0,0,1,0,0,1
+LB250,LB,food,restaurant order food delivery online Beirut Lebanon,2,https://latavola-lb.com/en/delivery/,1,0,1,0,1,0,0,1,1,0,0,1
+LB313,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,1,https://www.spinneyslebanon.com/delivery-locations,0,0,0,1,0,1,1,2,1,1,0,1
+LB377,LB,health,dental clinic book appointment Beirut Lebanon,1,https://mineersmilecenter.com/book-appointment,1,1,1,0,1,0,0,0,0,0,0,0
+LB442,LB,property,real estate agency properties for sale Beirut Lebanon,2,https://cedarkeysestates.com/,1,1,1,0,0,0,0,0,0,0,0,0
+LB504,LB,auto,car dealership showroom new cars Beirut Lebanon,1,https://www.theauto4.com/,1,1,1,0,0,0,0,0,0,0,0,0
+LB555,LB,services,business consulting accounting firm contact Beirut Lebanon,1,https://www.bureauharika.com/about.html,1,1,0,0,0,0,0,0,0,0,0,0
+LB002,LB,fashion,clothing fashion shop online Beirut Lebanon,2,https://fashiondeclare.com/,1,1,0,0,0,1,0,0,0,0,0,0
+LB066,LB,electronics,electronics laptops store buy online Beirut Lebanon,2,https://mediatechlb.com/biggest-selection-of-laptops-and-accessories-in-lebanon/,0,0,0,0,0,1,0,0,1,1,0,1
+LB127,LB,home,furniture home decor online store Beirut Lebanon,3,https://sinnohome.com/collections/home-decor-products,1,0,1,0,0,1,1,2,1,1,0,0
+LB186,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,2,https://daouk.com/,0,0,1,0,0,1,0,1,0,0,0,0
+LB251,LB,food,restaurant order food delivery online Beirut Lebanon,3,https://salata.co/facts-beirut,0,0,0,0,0,0,0,0,0,0,0,0
+LB317,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,5,https://www.carrefourlebanon.com/maflbn/en,0,0,0,1,0,1,1,0,1,0,0,1
+LB378,LB,health,dental clinic book appointment Beirut Lebanon,2,https://www.loungeclinic.com/locations/beirut/,1,0,1,0,0,0,0,0,0,0,0,0
+LB444,LB,property,real estate agency properties for sale Beirut Lebanon,4,https://pbm-leb.com/en/buy,1,1,1,0,1,0,0,0,0,0,0,0
+LB505,LB,auto,car dealership showroom new cars Beirut Lebanon,2,https://www.chevroletarabia.com/lb-en/find-a-dealer,0,0,0,0,0,0,0,0,0,0,0,0
+LB556,LB,services,business consulting accounting firm contact Beirut Lebanon,2,https://jmkaudit.com/,1,0,0,0,0,0,1,0,0,0,0,0
+LB003,LB,fashion,clothing fashion shop online Beirut Lebanon,3,https://www.klothlb.com/pages/about-kloth,1,1,1,0,0,1,1,1,1,0,0,0
+LB067,LB,electronics,electronics laptops store buy online Beirut Lebanon,3,https://isolvedit.me/collections/laptops,1,0,1,0,0,1,1,1,1,0,0,1
+LB129,LB,home,furniture home decor online store Beirut Lebanon,5,https://sleepcomfortdeco.com/,0,0,0,0,0,1,1,1,0,0,0,0
+LB187,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,3,https://www.duft-lb.com/about/,1,0,1,0,0,1,1,1,1,0,0,1
+LB252,LB,food,restaurant order food delivery online Beirut Lebanon,4,https://chickenway.me/,1,0,1,1,0,0,0,0,1,0,0,1
+LB318,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,6,https://tawfeer.market/,1,1,0,1,0,0,0,0,0,0,0,0
+LB380,LB,health,dental clinic book appointment Beirut Lebanon,4,https://www.achrafiehdentalclinic.com/contact,0,0,0,0,1,0,0,0,0,0,0,0
+LB445,LB,property,real estate agency properties for sale Beirut Lebanon,5,https://www.rukunrealestate.com/,1,1,1,0,0,0,0,0,0,0,0,0
+LB506,LB,auto,car dealership showroom new cars Beirut Lebanon,3,https://milcar.me/,1,1,0,0,0,0,0,0,0,0,0,0
+LB557,LB,services,business consulting accounting firm contact Beirut Lebanon,3,https://www.bakertillylb.com/locations/office-beirut,0,0,0,0,1,0,0,0,0,0,0,0
+LB004,LB,fashion,clothing fashion shop online Beirut Lebanon,4,https://murexboutique.com/,0,1,1,0,0,1,0,0,0,0,0,0
+LB068,LB,electronics,electronics laptops store buy online Beirut Lebanon,4,https://www.gomicrocity.com/laptops,1,1,1,0,1,1,1,1,0,0,0,0
+LB131,LB,home,furniture home decor online store Beirut Lebanon,7,https://lb.kare-design.com/en/beirut,1,1,0,0,0,0,1,0,0,0,0,0
+LB188,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,4,https://thediosabeautyshop.com/collections/all,0,0,0,0,0,1,1,0,0,0,0,0
+LB256,LB,food,restaurant order food delivery online Beirut Lebanon,8,https://rest.thrubits.com/pages/2,0,1,1,0,1,0,1,2,1,0,0,0
+LB322,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,10,https://promarche.com.lb/about,1,1,0,0,0,0,0,0,0,0,0,0
+LB381,LB,health,dental clinic book appointment Beirut Lebanon,5,https://www.drzalaket.com/en/about/Booking,0,1,1,0,0,0,0,0,0,0,0,0
+LB446,LB,property,real estate agency properties for sale Beirut Lebanon,6,https://www.whiterealestategroup.com/,1,1,1,0,0,0,0,0,0,0,0,0
+LB507,LB,auto,car dealership showroom new cars Beirut Lebanon,4,https://chevrolet.impex.com.lb/locations/,1,0,1,0,0,0,0,0,0,0,0,0
+LB558,LB,services,business consulting accounting firm contact Beirut Lebanon,4,https://kandkauditors.com/contact/,1,1,0,0,0,0,0,0,0,0,0,0
+LB005,LB,fashion,clothing fashion shop online Beirut Lebanon,5,https://www.vesnaboutique.com/,1,0,1,0,0,0,1,1,0,1,0,0
+LB069,LB,electronics,electronics laptops store buy online Beirut Lebanon,5,https://pts-online.com/,1,1,1,0,0,1,1,1,0,0,0,0
+LB132,LB,home,furniture home decor online store Beirut Lebanon,8,https://nooklivin.com/,0,0,1,0,1,1,0,1,0,0,0,0
+LB189,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,5,https://damasklb.com/pages/about-us,0,1,1,0,0,1,1,1,0,0,0,0
+LB258,LB,food,restaurant order food delivery online Beirut Lebanon,10,https://baguettebeirut.com/,0,0,1,0,1,0,0,0,0,0,0,0
+LB325,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,13,https://freshlylb.com/,1,1,0,0,0,0,0,0,0,0,0,0
+LB382,LB,health,dental clinic book appointment Beirut Lebanon,6,https://drgeorgebardawil.com/contact/,1,1,1,0,0,0,0,0,0,0,0,0
+LB447,LB,property,real estate agency properties for sale Beirut Lebanon,7,https://rm-realestateconsultant.com/property-type/residential/,1,0,0,0,0,0,1,0,0,0,0,0
+LB508,LB,auto,car dealership showroom new cars Beirut Lebanon,5,https://gmc.rymco.com/locations/rymco-showroom/,1,0,0,0,0,0,0,0,0,0,0,0
+LB559,LB,services,business consulting accounting firm contact Beirut Lebanon,5,https://www.habachconsulting.com/,1,1,0,0,0,0,0,0,0,0,0,0
+LB008,LB,fashion,clothing fashion shop online Beirut Lebanon,8,https://taffetaboutique.com/about/,0,1,0,0,0,1,0,2,1,0,0,0
+LB070,LB,electronics,electronics laptops store buy online Beirut Lebanon,6,https://outgeeked.net/shop/,1,1,0,0,0,1,0,1,1,0,0,1
+LB133,LB,home,furniture home decor online store Beirut Lebanon,9,https://objetilb.com/,1,1,1,0,0,1,1,2,0,1,0,0
+LB190,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,6,https://fawazholding.com/retail-beauty/,1,1,1,0,0,0,0,0,0,0,0,0
+LB260,LB,food,restaurant order food delivery online Beirut Lebanon,12,https://thewoklb.com/branches/beirut/,1,1,1,0,1,0,0,0,0,0,0,0
+LB332,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,20,https://clickomart.com/en/c/about_us,1,0,1,1,1,1,0,0,1,0,0,1
+LB384,LB,health,dental clinic book appointment Beirut Lebanon,8,https://younesdental.com/,1,1,1,0,0,0,1,0,0,0,0,0
+LB448,LB,property,real estate agency properties for sale Beirut Lebanon,8,https://dealers-group.com/property-status/for-sale/,1,0,1,0,0,0,1,0,0,0,0,0
+LB509,LB,auto,car dealership showroom new cars Beirut Lebanon,6,https://www.gaclebanon.com/locateus,0,0,0,0,0,0,0,0,0,0,0,0
+LB560,LB,services,business consulting accounting firm contact Beirut Lebanon,6,https://www.khatibaudit.com/about-us,1,1,0,0,0,0,0,0,0,0,0,0
+LB009,LB,fashion,clothing fashion shop online Beirut Lebanon,9,https://driplabonline.com/,0,0,1,0,0,1,1,1,1,0,0,1
+LB071,LB,electronics,electronics laptops store buy online Beirut Lebanon,7,https://hamdanelectronics.com/collections/laptops,1,0,1,0,0,1,1,2,0,1,0,0
+LB134,LB,home,furniture home decor online store Beirut Lebanon,10,https://urbannestconcept.com/,1,1,0,0,0,1,1,0,0,0,0,0
+LB191,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,7,https://ramasat.com/pages/store-locator-lb,0,0,0,1,0,1,1,1,0,0,0,0
+LB262,LB,food,restaurant order food delivery online Beirut Lebanon,14,https://wadilidelivery.com/,1,1,1,1,0,0,1,0,1,0,0,1
+LB335,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,23,https://mahfouzmarket.com/,1,1,0,0,0,1,0,0,0,0,0,0
+LB385,LB,health,dental clinic book appointment Beirut Lebanon,9,https://asdc.clinic/book-now/,1,1,1,0,0,0,0,0,0,0,0,0
+LB449,LB,property,real estate agency properties for sale Beirut Lebanon,9,https://eeestate.com/,1,1,0,0,0,0,1,0,0,0,0,0
+LB510,LB,auto,car dealership showroom new cars Beirut Lebanon,7,https://www.mini-lebanon.com/find-us/city-showroom/,1,1,1,0,0,0,1,0,0,0,0,0
+LB010,LB,fashion,clothing fashion shop online Beirut Lebanon,10,https://nakhleboutiques.com/,0,0,1,0,0,1,1,2,1,0,0,0
+LB073,LB,electronics,electronics laptops store buy online Beirut Lebanon,9,https://hightechlb.com/,0,0,0,0,0,1,1,0,0,0,0,0
+LB136,LB,home,furniture home decor online store Beirut Lebanon,12,https://weavebeirut.com/,0,0,0,0,0,1,1,1,0,0,0,0
+LB192,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,8,https://aromagardenlb.com/pages/beauty-store-lebanon,0,1,1,0,0,1,1,1,1,0,0,1
+LB269,LB,food,restaurant order food delivery online Beirut Lebanon,21,https://www.sliceandbowl.com/,0,1,1,0,0,0,0,0,0,0,0,0
+LB336,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,24,https://whisktakershop.com/pages/find-us,0,0,0,0,0,1,1,2,1,0,0,0
+LB388,LB,health,dental clinic book appointment Beirut Lebanon,12,https://www.khourydentalclinic.com/badaro/beirut/lebanon/,1,1,1,0,0,0,0,0,0,0,0,0
+LB451,LB,property,real estate agency properties for sale Beirut Lebanon,11,https://phoeniciaproperty.com/Buy.html,0,0,0,0,0,0,0,0,0,0,0,0
+LB513,LB,auto,car dealership showroom new cars Beirut Lebanon,10,https://www.bmw-lebanon.com/find-us/,1,0,0,0,0,0,1,0,0,0,0,0
+LB011,LB,fashion,clothing fashion shop online Beirut Lebanon,11,https://nadasawaya.com/pages/visit-our-boutique,1,1,1,0,0,1,1,1,1,0,0,1
+LB074,LB,electronics,electronics laptops store buy online Beirut Lebanon,10,https://igoteck.com/,1,1,1,0,0,1,0,0,1,0,0,1
+LB137,LB,home,furniture home decor online store Beirut Lebanon,13,https://baytistore.com/en/,1,1,0,0,0,1,1,0,0,0,0,0
+LB193,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,9,https://www.beirutfreezone.com/,0,0,1,0,1,0,0,0,1,0,0,1
+LB275,LB,food,restaurant order food delivery online Beirut Lebanon,27,https://mahabati.co/en/,0,0,0,1,1,0,0,0,0,1,0,0
+LB337,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,25,https://kelchi.com/customer-information/,1,1,0,1,0,1,1,1,1,1,0,1
+LB389,LB,health,dental clinic book appointment Beirut Lebanon,13,https://dentalpluslb.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB452,LB,property,real estate agency properties for sale Beirut Lebanon,12,https://www.jskre.com/listings/for-sale-in-beirut,0,0,1,0,0,0,0,0,0,0,0,0
+LB514,LB,auto,car dealership showroom new cars Beirut Lebanon,11,https://autobakhos.com/,0,0,0,0,0,0,0,0,0,0,0,0
+LB012,LB,fashion,clothing fashion shop online Beirut Lebanon,12,https://www.rivetandfrill.net/,1,1,0,0,0,1,1,1,1,1,0,1
+LB075,LB,electronics,electronics laptops store buy online Beirut Lebanon,11,https://tech.com.lb/,0,0,1,0,0,0,0,1,0,1,0,0
+LB138,LB,home,furniture home decor online store Beirut Lebanon,14,https://www.rayanesbhomes.com/,0,0,0,0,0,1,1,0,0,0,0,0
+LB194,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,10,https://blabbik.com/en/services/details/perfume-store,1,1,1,1,0,0,1,1,0,0,0,0
+LB280,LB,food,restaurant order food delivery online Beirut Lebanon,32,https://sportingclub.com/restaurants/feluka,1,1,1,0,0,0,0,0,0,0,0,0
+LB338,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,26,https://holdnshop.com/en-lb,1,1,0,0,0,1,0,0,1,0,0,1
+LB390,LB,health,dental clinic book appointment Beirut Lebanon,14,https://nicolegeha.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB455,LB,property,real estate agency properties for sale Beirut Lebanon,15,https://compass-lebanon.com/,1,0,0,0,0,0,1,0,0,0,0,0
+LB517,LB,auto,car dealership showroom new cars Beirut Lebanon,14,https://www.deals-onwheels.com/about-us,1,1,0,0,0,0,0,0,0,0,0,0
+LB013,LB,fashion,clothing fashion shop online Beirut Lebanon,13,https://globeirut.com/,0,1,1,0,0,1,0,2,1,0,0,1
+LB076,LB,electronics,electronics laptops store buy online Beirut Lebanon,12,https://technationlb.com/,1,1,1,0,0,0,0,0,1,0,0,1
+LB144,LB,home,furniture home decor online store Beirut Lebanon,20,https://www.salehdeco.com/,1,1,1,0,0,0,1,0,0,0,0,0
+LB197,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,13,https://beirutessence.com/,1,1,1,0,0,1,0,0,1,0,0,1
+LB285,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,5,https://ala.menu/ar/lebanon,0,0,1,0,0,0,1,2,1,1,0,0
+LB343,LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,31,https://epi-holding.com/8071-2/,0,0,0,1,0,0,0,0,0,0,0,0
+LB391,LB,health,dental clinic book appointment Beirut Lebanon,15,https://smileavenuebeirut.com/contact/,1,0,1,0,0,0,0,0,0,0,0,0
+LB457,LB,property,real estate agency properties for sale Beirut Lebanon,17,https://www.reverarealty.com/properties/,1,0,1,0,1,0,0,0,0,0,0,0
+LB520,LB,auto,car dealership showroom new cars Beirut Lebanon,17,https://www.infiniti-lebanon.com/dealers/dealer-chiyah.html,1,0,0,0,0,0,0,0,0,0,0,0
+LB014,LB,fashion,clothing fashion shop online Beirut Lebanon,14,https://maison123-lb.com/,1,0,0,0,0,1,0,2,1,1,0,0
+LB077,LB,electronics,electronics laptops store buy online Beirut Lebanon,13,https://fawtechlb.com/,0,0,1,0,0,1,1,1,0,0,0,0
+LB152,LB,home,furniture home decor online store Beirut Lebanon,28,https://rachidihome.com/,0,0,1,0,0,1,1,0,1,0,0,1
+LB198,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,14,https://www.abdulghanitrading.com/,1,1,1,0,0,0,1,0,1,0,0,1
+LB294,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,14,https://www.hawalebanon.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB361,LB,grocery,سوبرماركت توصيل البقالة لبنان بيروت,17,https://theasia.online/ar/service/lebanon-spinneys-lebanon,0,1,0,1,1,0,0,1,0,0,0,0
+LB393,LB,health,dental clinic book appointment Beirut Lebanon,17,https://ferraridentalclinic.com/contact/,1,1,1,0,0,0,0,0,0,0,0,0
+LB458,LB,property,real estate agency properties for sale Beirut Lebanon,18,https://century21.com.lb/Property/sale/residential,1,1,1,0,0,0,0,0,0,0,0,0
+LB521,LB,auto,car dealership showroom new cars Beirut Lebanon,18,https://dealer.porsche.com/lb/beirut,1,0,0,0,1,0,0,0,0,0,0,0
+LB018,LB,fashion,clothing fashion shop online Beirut Lebanon,18,https://www.buybuy.com.lb/,1,1,1,0,0,1,1,2,1,0,0,1
+LB078,LB,electronics,electronics laptops store buy online Beirut Lebanon,14,https://masdarleb.com/en,1,1,1,0,1,1,1,1,1,0,0,1
+LB158,LB,home,متجر اثاث منزلي لبنان بيروت,5,https://instylemodernwoodart.com/ar,1,1,1,0,0,0,0,0,0,0,0,0
+LB199,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,15,https://jack-giftscosmetica.com/ar,0,0,1,0,0,1,1,1,1,0,0,1
+LB295,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,15,https://wafferli.com/shopping/menus/ar,0,0,0,0,0,0,0,0,0,0,0,0
+LB370,LB,grocery,سوبرماركت توصيل البقالة لبنان بيروت,26,https://www.newelna.com/,1,0,1,1,0,0,0,0,0,0,0,0
+LB394,LB,health,dental clinic book appointment Beirut Lebanon,18,https://camelliapolyclinic.com/,1,1,0,0,0,0,0,0,0,0,0,0
+LB460,LB,property,real estate agency properties for sale Beirut Lebanon,20,https://www.real-estate-lebanon.com/,0,1,0,0,0,0,0,0,0,0,0,0
+LB524,LB,auto,car dealership showroom new cars Beirut Lebanon,21,https://astonmartinlebanon.com/,0,0,0,0,0,0,0,0,0,0,0,0
+LB019,LB,fashion,clothing fashion shop online Beirut Lebanon,19,https://jazzmin.co/,0,0,0,0,0,1,0,1,0,0,0,0
+LB079,LB,electronics,electronics laptops store buy online Beirut Lebanon,15,https://technodel.net/shop,1,0,1,0,1,1,1,1,1,1,0,1
+LB164,LB,home,متجر اثاث منزلي لبنان بيروت,11,https://yamout.co/ar/,1,1,1,0,0,0,0,0,0,0,0,0
+LB201,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,17,https://samsfragrances.com/pages/about-us,0,1,1,0,0,1,1,0,1,0,0,1
+LB303,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,23,https://menu.classicshawarma.com/ar/,1,0,0,0,0,0,0,0,0,0,0,0
+LB375,LB,grocery,سوبرماركت توصيل البقالة لبنان بيروت,31,https://gomarketlb.com/,1,0,1,0,1,1,0,0,1,0,0,1
+LB395,LB,health,dental clinic book appointment Beirut Lebanon,19,https://www.freshdent-clinic.com/contact.php,0,0,1,0,0,0,0,0,0,0,0,0
+LB463,LB,property,real estate agency properties for sale Beirut Lebanon,23,https://ramcolb.com/,1,0,1,0,1,0,0,0,0,0,0,0
+LB525,LB,auto,car dealership showroom new cars Beirut Lebanon,22,https://www.anbholding.com/contactus,1,0,1,0,0,0,0,0,0,0,0,0
+LB020,LB,fashion,clothing fashion shop online Beirut Lebanon,20,https://noraelb.com/,0,0,1,1,0,0,1,0,1,0,0,1
+LB080,LB,electronics,electronics laptops store buy online Beirut Lebanon,16,https://www.bettercalltarhini.com/,1,1,1,0,1,1,1,0,1,0,0,1
+LB167,LB,home,متجر اثاث منزلي لبنان بيروت,14,https://sabraouifurniture.com/ar/about,1,0,1,0,0,0,0,2,0,0,0,0
+LB202,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,18,https://fragrancezone.co/,0,0,1,0,0,0,1,2,1,0,0,1
+LB305,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,25,https://na7ledelivery.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB399,LB,health,dental clinic book appointment Beirut Lebanon,23,https://dentalineclinics.simplybook.me/sheduler/manage,0,0,0,0,0,0,0,0,0,0,0,0
+LB473,LB,property,شركة عقارات للبيع لبنان بيروت,1,https://imadrealestate.com/ar/,1,1,0,0,1,0,1,0,0,0,1,0
+LB527,LB,auto,car dealership showroom new cars Beirut Lebanon,24,https://chidiacpocc.com/stm_megamenu/new-cars/,1,0,0,0,0,0,0,0,0,0,0,0
+LB021,LB,fashion,clothing fashion shop online Beirut Lebanon,21,https://jouni-style.com/,0,1,0,0,0,0,0,2,1,0,0,1
+LB081,LB,electronics,electronics laptops store buy online Beirut Lebanon,17,https://mzonelb.com/shop/,1,0,1,0,0,1,1,0,0,0,0,0
+LB168,LB,home,متجر اثاث منزلي لبنان بيروت,15,https://buyrouth.com/ar/policies/contact-information,1,1,1,0,0,1,0,2,1,0,0,1
+LB203,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,19,https://shopinbeirut.com/stores/feel22,1,0,1,0,0,1,1,0,0,0,0,0
+LB309,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,29,https://watadish.com/ar,0,1,0,0,0,0,1,2,0,0,0,0
+LB400,LB,health,dental clinic book appointment Beirut Lebanon,24,https://www.ghenwadentalclinic.com/contact-us/,0,0,1,0,1,0,0,0,0,0,0,0
+LB474,LB,property,شركة عقارات للبيع لبنان بيروت,2,https://lebaqar.com/for-sale,0,0,1,0,1,0,0,0,0,0,0,0
+LB528,LB,auto,car dealership showroom new cars Beirut Lebanon,25,https://www.astonmartin.com/en/dealers/aston-martin-beirut,0,1,0,0,0,0,0,0,0,0,0,0
+LB022,LB,fashion,clothing fashion shop online Beirut Lebanon,22,https://www.piaffboutique.com/,1,0,1,0,0,1,1,1,1,0,0,1
+LB082,LB,electronics,electronics laptops store buy online Beirut Lebanon,18,https://safalb.com/,1,1,1,0,0,1,1,0,0,0,0,0
+LB174,LB,home,متجر اثاث منزلي لبنان بيروت,21,https://www.relaxhomelb.com/,0,0,1,0,0,0,0,0,0,0,0,0
+LB205,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,21,https://www.parabee-lb.com/about,0,1,1,0,0,0,0,1,1,0,0,1
+LB310,LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,30,https://lebanondash.com/,1,1,1,1,1,0,0,2,0,0,0,0
+LB401,LB,health,dental clinic book appointment Beirut Lebanon,25,https://drnourdental.com/clinics/,1,0,1,0,1,0,0,0,0,0,0,0
+LB475,LB,property,شركة عقارات للبيع لبنان بيروت,3,https://www.lebanonmls.com.lb/ar/properties/commercial-property,1,0,1,0,1,0,0,0,0,0,0,0
+LB529,LB,auto,car dealership showroom new cars Beirut Lebanon,26,https://abidaherautogroup.com/,0,0,0,0,1,0,0,0,0,0,0,0
+LB023,LB,fashion,clothing fashion shop online Beirut Lebanon,23,https://boutique55official.com/,0,0,1,0,0,1,1,1,0,0,0,0
+LB086,LB,electronics,electronics laptops store buy online Beirut Lebanon,22,https://ncslb.com/,0,0,1,0,0,1,0,1,0,0,0,0
+LB206,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,22,https://scentsquarebyghadi.com/,0,0,1,0,0,1,0,1,1,0,0,1
+LB402,LB,health,dental clinic book appointment Beirut Lebanon,26,https://lumident-lb.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB479,LB,property,شركة عقارات للبيع لبنان بيروت,7,https://iqariagroup.com/about_us.php,0,1,0,0,0,0,0,0,0,0,0,0
+LB530,LB,auto,car dealership showroom new cars Beirut Lebanon,27,https://toyotalebanon.com/Book-a-Video-Chat,1,1,0,0,0,0,0,0,0,0,0,0
+LB025,LB,fashion,clothing fashion shop online Beirut Lebanon,25,https://www.unlimitedleb.com/,0,0,0,0,0,1,0,1,0,0,0,0
+LB090,LB,electronics,electronics laptops store buy online Beirut Lebanon,26,https://ayoubcomputers.com/,1,1,1,0,0,1,1,1,0,0,0,0
+LB207,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,23,https://www.traboulssi.com/,0,1,1,0,0,1,1,1,1,0,0,1
+LB407,LB,health,dental clinic book appointment Beirut Lebanon,31,https://www.drmichelekhabbaz.com/,0,0,1,0,0,0,0,0,0,0,0,0
+LB482,LB,property,شركة عقارات للبيع لبنان بيروت,10,https://www.realestate.com.lb/ar/buy-properties-lebanon,0,0,0,0,0,0,0,0,0,0,0,0
+LB531,LB,auto,car dealership showroom new cars Beirut Lebanon,28,https://halalev.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB026,LB,fashion,clothing fashion shop online Beirut Lebanon,26,https://pavialeb.com/,1,0,1,0,1,1,0,0,1,0,0,1
+LB093,LB,electronics,electronics laptops store buy online Beirut Lebanon,29,https://jakcomputer.com/,1,0,1,0,0,1,1,0,1,0,0,1
+LB208,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,24,https://cornerscents.com/,0,1,1,0,0,1,1,0,0,0,0,0
+LB408,LB,health,dental clinic book appointment Beirut Lebanon,32,https://smilineclinics.com/,1,1,1,0,0,0,0,0,0,0,0,0
+LB484,LB,property,شركة عقارات للبيع لبنان بيروت,12,https://findersgrp.com/ar/properties-for-sale-in-beirut,1,1,1,0,1,0,0,0,0,0,0,0
+LB536,LB,auto,معرض سيارات للبيع لبنان بيروت,1,https://masterscarlb.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB029,LB,fashion,clothing fashion shop online Beirut Lebanon,29,https://metnibros.com/,0,1,0,0,0,1,1,0,0,0,0,0
+LB095,LB,electronics,متجر لابتوب الكترونيات لبنان بيروت,1,https://terabyte.computer/,0,0,1,0,0,1,1,0,0,1,0,0
+LB210,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,26,https://trb-cosmetics.com/,0,1,1,0,0,1,1,1,1,0,0,1
+LB413,LB,health,عيادة اسنان حجز موعد لبنان بيروت,5,https://www.dentalstudiolb.com/contact-us-ar.html,1,0,1,0,0,0,0,0,0,0,0,0
+LB491,LB,property,شركة عقارات للبيع لبنان بيروت,19,https://www.primetrustrealestate.com/,1,0,1,0,0,0,0,0,0,0,0,0
+LB537,LB,auto,معرض سيارات للبيع لبنان بيروت,2,https://autobeeb.com/ar/dealer/%D8%B9%D8%B2%D9%8A-%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86/bc0d58d7-af20-4dca-8967-817560f9c73f,1,1,1,0,0,0,0,0,0,0,0,0
+LB031,LB,fashion,clothing fashion shop online Beirut Lebanon,31,https://chicbeirut.com/,0,1,1,0,0,0,0,0,1,0,0,1
+LB096,LB,electronics,متجر لابتوب الكترونيات لبنان بيروت,2,https://nbc.com.lb/,1,1,1,0,1,1,0,0,0,0,0,0
+LB213,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,29,https://www.fragrancegallery.net/faq,0,1,1,0,1,0,0,2,1,0,0,1
+LB415,LB,health,عيادة اسنان حجز موعد لبنان بيروت,7,https://imdent.com/clinics/smile-clinic-by-dr-raji-achour-pqau3et5,1,0,0,0,0,0,1,0,0,0,0,0
+LB492,LB,property,شركة عقارات للبيع لبنان بيروت,20,https://darna.me/ar,0,0,0,1,1,0,0,0,0,0,0,0
+LB539,LB,auto,معرض سيارات للبيع لبنان بيروت,4,https://0ucar.com/ar/,0,0,0,0,1,0,1,0,0,0,0,0
+LB035,LB,fashion,ملابس تسوق اون لاين لبنان بيروت,3,https://outletbyyasma.com/catalog/outlet-beirut,0,0,0,0,0,0,0,0,0,0,0,0
+LB098,LB,electronics,متجر لابتوب الكترونيات لبنان بيروت,4,https://computechsleb.com/ar,1,1,1,0,0,0,0,0,1,0,1,1
+LB215,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,31,https://www.matarbeauty.com/,1,0,1,0,0,0,0,0,1,0,0,1
+LB421,LB,health,عيادة اسنان حجز موعد لبنان بيروت,13,https://lavie-clinics.com/la-vie/ar/,1,0,0,0,0,0,0,0,0,0,0,0
+LB541,LB,auto,معرض سيارات للبيع لبنان بيروت,6,https://carslore.com/ar/munshaa/743210b503414d32/autotrading/,0,0,0,0,1,0,0,0,0,0,0,0
+LB036,LB,fashion,ملابس تسوق اون لاين لبنان بيروت,4,https://sindibadexpress.com/ar,1,1,1,0,0,0,1,0,1,0,1,1
+LB100,LB,electronics,متجر لابتوب الكترونيات لبنان بيروت,6,https://www.beirutxtech.com/ar/pages/about,0,0,1,0,0,1,1,1,1,0,0,1
+LB216,LB,beauty,perfume cosmetics store buy online Beirut Lebanon,32,https://www.naghambeauty.com/,1,0,1,0,0,1,0,1,1,0,0,1
+LB422,LB,health,عيادة اسنان حجز موعد لبنان بيروت,14,https://drfatimanasser.com/ar/,1,0,1,0,1,0,0,0,0,0,0,0
+LB544,LB,auto,معرض سيارات للبيع لبنان بيروت,9,https://siyarat.me/ar/listings,0,0,0,1,0,0,1,0,0,0,0,0
+LB101,LB,electronics,متجر لابتوب الكترونيات لبنان بيروت,7,https://compu-techno.com/,0,0,1,0,0,0,0,0,0,0,0,0
+LB219,LB,beauty,متجر عطور وتجميل لبنان بيروت,3,https://aquakousba.com/ar,1,0,1,0,0,0,0,0,0,0,0,0
+LB427,LB,health,عيادة اسنان حجز موعد لبنان بيروت,19,https://www.tradhospital.com/ar/%D8%A7%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%B7%D8%A8%D9%8A%D8%A8/,1,1,0,0,0,0,0,0,0,0,0,0
+LB546,LB,auto,معرض سيارات للبيع لبنان بيروت,11,https://autoavenuelb.com/ar/,1,0,1,0,0,0,0,0,0,0,0,0

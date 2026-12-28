@@ -32,3 +32,4 @@ assert len(names) == len(set(names)) == 26
 assert old["audit_metadata"]["total_entities_analyzed"] == 28
 print("June: 26 named records verified, original claim of 28 unresolved.")
 subprocess.run([sys.executable, str(root / "uae-mobile/scripts/verify.py")], check=True)
+subprocess.run([sys.executable, str(root / "digital-friction/verify.py")], check=True)

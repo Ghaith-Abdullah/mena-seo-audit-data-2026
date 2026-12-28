@@ -1,0 +1,55 @@
+{
+  "blog": "https://blog.ghayth-abdallah.com/",
+  "timezone": "Asia/Beirut",
+  "articles": [
+    {
+      "part": 1,
+      "title": "Where can a customer get stuck? A 500-site study of Lebanon and the Gulf",
+      "slug": "digital-friction-lebanon-gulf-study",
+      "scheduledPublication": "2026-12-30T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/01.png"
+    },
+    {
+      "part": 2,
+      "title": "Does your Lebanese store need a payment gateway? Run the numbers first",
+      "slug": "payment-gateway-lebanon-break-even",
+      "scheduledPublication": "2027-01-01T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/02.png"
+    },
+    {
+      "part": 3,
+      "title": "Should you build a mobile app? Test the second visit first",
+      "slug": "when-to-build-a-mobile-app",
+      "scheduledPublication": "2027-01-03T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/03.png"
+    },
+    {
+      "part": 4,
+      "title": "Guest checkout or forced registration? Test the forgotten password",
+      "slug": "guest-checkout-account-registration",
+      "scheduledPublication": "2027-01-06T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/04.png"
+    },
+    {
+      "part": 5,
+      "title": "Cash on delivery or online payment? Show buyers the exceptions early",
+      "slug": "cash-on-delivery-online-payment-lebanon",
+      "scheduledPublication": "2027-01-08T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/05.png"
+    },
+    {
+      "part": 6,
+      "title": "PWA or native app? Start with a link that survives the handoff",
+      "slug": "pwa-vs-native-app-mobile-access",
+      "scheduledPublication": "2027-01-10T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/06.png"
+    },
+    {
+      "part": 7,
+      "title": "What does an unnecessary feature cost after launch?",
+      "slug": "cost-of-unnecessary-website-features",
+      "scheduledPublication": "2027-01-13T09:00:00+02:00",
+      "figure": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/figures/07.png"
+    }
+  ]
+}

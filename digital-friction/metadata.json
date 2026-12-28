@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "identifier": "DO-MENA-2026-12-003",
+  "name": "Digital friction in Lebanon and the Gulf",
+  "creator": {
+    "@type": "Person",
+    "name": "Ghaith Abdullah",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Dynamic ORD"
+    }
+  },
+  "temporalCoverage": "2026-12-28",
+  "description": "500 sampled search landing hosts, including 492 comparable text extracts and a separate 200-page Lebanon HTML check. No customer transactions.",
+  "url": "https://github.com/Ghaith-Abdullah/mena-seo-audit-data-2026/tree/main/digital-friction",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "examples.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/examples.csv",
+      "sha256": "39ffef83a2b570a9fccbbe04b40fbc0a979b86e6e9cf6d9e70ed6f0e3f2e56b7",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "followups.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/followups.csv",
+      "sha256": "4e17932edeb92864cd51601c82b67a0aa3e44207fc235c0a64e7a07d39a377bb",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "gulf.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/gulf.csv",
+      "sha256": "fb90557b2cc1faf3c0812f3b807ee3fbb26fe415a6fa9901386d7f5245936114",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "lebanon-text.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/lebanon-text.csv",
+      "sha256": "377abe1b7f14533a338d011190366a92e188f404d05845540d3e904d32923142",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "pages.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/pages.csv",
+      "sha256": "3f3453a0fc267b48cd4ccaa95093d02b727251a00d1e219c58f0b33c5bf38c3a",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "queries.csv",
+      "contentUrl": "https://raw.githubusercontent.com/Ghaith-Abdullah/mena-seo-audit-data-2026/main/digital-friction/data/queries.csv",
+      "sha256": "dc122cb4c0482b219116b165310ec2fa0e49f788d39bcc2647a41ad6a8e1ee2f",
+      "encodingFormat": "text/csv"
+    }
+  ]
+}

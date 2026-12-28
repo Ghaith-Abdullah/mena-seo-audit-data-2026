@@ -14,5 +14,14 @@
       "metadata": "uae-mobile/metadata.json",
       "methodology": "uae-mobile/METHODOLOGY.md"
     }
+  ],
+  "scheduledSeries": [
+    {
+      "id": "DO-MENA-2026-12-003",
+      "name": "Digital friction in Lebanon and the Gulf",
+      "metadata": "digital-friction/metadata.json",
+      "methodology": "digital-friction/METHODOLOGY.md",
+      "calendar": "digital-friction/schedule.json"
+    }
   ]
 }

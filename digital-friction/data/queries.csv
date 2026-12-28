@@ -1,0 +1,101 @@
+market,sector,query,returned
+AE,fashion,clothing fashion shop online Dubai UAE,20
+AE,fashion,ملابس تسوق اون لاين الإمارات دبي,19
+AE,electronics,electronics laptops store buy online Dubai UAE,20
+AE,electronics,متجر لابتوب الكترونيات الإمارات دبي,11
+AE,home,furniture home decor online store Dubai UAE,20
+AE,home,متجر اثاث منزلي الإمارات دبي,20
+AE,beauty,perfume cosmetics store buy online Dubai UAE,20
+AE,beauty,متجر عطور وتجميل الإمارات دبي,20
+AE,food,restaurant order food delivery online Dubai UAE,17
+AE,food,مطعم طلب وجبات اون لاين الإمارات دبي,16
+AE,grocery,supermarket grocery shop online delivery Dubai UAE,20
+AE,grocery,سوبرماركت توصيل البقالة الإمارات دبي,20
+AE,health,dental clinic book appointment Dubai UAE,20
+AE,health,عيادة اسنان حجز موعد الإمارات دبي,20
+AE,property,real estate agency properties for sale Dubai UAE,18
+AE,property,شركة عقارات للبيع الإمارات دبي,20
+AE,auto,car dealership showroom new cars Dubai UAE,20
+AE,auto,معرض سيارات للبيع الإمارات دبي,20
+AE,services,business consulting accounting firm contact Dubai UAE,20
+AE,services,شركة استشارات محاسبة الإمارات دبي,20
+KW,fashion,clothing fashion shop online Kuwait City Kuwait,20
+KW,fashion,ملابس تسوق اون لاين الكويت,20
+KW,electronics,electronics laptops store buy online Kuwait City Kuwait,4
+KW,electronics,متجر لابتوب الكترونيات الكويت,10
+KW,home,furniture home decor online store Kuwait City Kuwait,20
+KW,home,متجر اثاث منزلي الكويت,20
+KW,beauty,perfume cosmetics store buy online Kuwait City Kuwait,20
+KW,beauty,متجر عطور وتجميل الكويت,20
+KW,food,restaurant order food delivery online Kuwait City Kuwait,15
+KW,food,مطعم طلب وجبات اون لاين الكويت,15
+KW,grocery,supermarket grocery shop online delivery Kuwait City Kuwait,20
+KW,grocery,سوبرماركت توصيل البقالة الكويت,20
+KW,health,dental clinic book appointment Kuwait City Kuwait,20
+KW,health,عيادة اسنان حجز موعد الكويت,20
+KW,property,real estate agency properties for sale Kuwait City Kuwait,20
+KW,property,شركة عقارات للبيع الكويت,20
+KW,auto,car dealership showroom new cars Kuwait City Kuwait,20
+KW,auto,معرض سيارات للبيع الكويت,20
+KW,services,business consulting accounting firm contact Kuwait City Kuwait,20
+KW,services,شركة استشارات محاسبة الكويت,20
+LB,fashion,clothing fashion shop online Beirut Lebanon,32
+LB,fashion,ملابس تسوق اون لاين لبنان بيروت,32
+LB,electronics,electronics laptops store buy online Beirut Lebanon,30
+LB,electronics,متجر لابتوب الكترونيات لبنان بيروت,30
+LB,home,furniture home decor online store Beirut Lebanon,29
+LB,home,متجر اثاث منزلي لبنان بيروت,31
+LB,beauty,perfume cosmetics store buy online Beirut Lebanon,32
+LB,beauty,متجر عطور وتجميل لبنان بيروت,32
+LB,food,restaurant order food delivery online Beirut Lebanon,32
+LB,food,مطعم طلب وجبات اون لاين لبنان بيروت,32
+LB,grocery,supermarket grocery shop online delivery Beirut Lebanon,32
+LB,grocery,سوبرماركت توصيل البقالة لبنان بيروت,32
+LB,health,dental clinic book appointment Beirut Lebanon,32
+LB,health,عيادة اسنان حجز موعد لبنان بيروت,32
+LB,property,real estate agency properties for sale Beirut Lebanon,32
+LB,property,شركة عقارات للبيع لبنان بيروت,31
+LB,auto,car dealership showroom new cars Beirut Lebanon,32
+LB,auto,معرض سيارات للبيع لبنان بيروت,19
+LB,services,business consulting accounting firm contact Beirut Lebanon,32
+LB,services,شركة استشارات محاسبة لبنان بيروت,32
+QA,fashion,clothing fashion shop online Doha Qatar,20
+QA,fashion,ملابس تسوق اون لاين قطر الدوحة,17
+QA,electronics,electronics laptops store buy online Doha Qatar,20
+QA,electronics,متجر لابتوب الكترونيات قطر الدوحة,18
+QA,home,furniture home decor online store Doha Qatar,20
+QA,home,متجر اثاث منزلي قطر الدوحة,18
+QA,beauty,perfume cosmetics store buy online Doha Qatar,20
+QA,beauty,متجر عطور وتجميل قطر الدوحة,20
+QA,food,restaurant order food delivery online Doha Qatar,14
+QA,food,مطعم طلب وجبات اون لاين قطر الدوحة,20
+QA,grocery,supermarket grocery shop online delivery Doha Qatar,20
+QA,grocery,سوبرماركت توصيل البقالة قطر الدوحة,20
+QA,health,dental clinic book appointment Doha Qatar,20
+QA,health,عيادة اسنان حجز موعد قطر الدوحة,20
+QA,property,real estate agency properties for sale Doha Qatar,20
+QA,property,شركة عقارات للبيع قطر الدوحة,20
+QA,auto,car dealership showroom new cars Doha Qatar,19
+QA,auto,معرض سيارات للبيع قطر الدوحة,20
+QA,services,business consulting accounting firm contact Doha Qatar,20
+QA,services,شركة استشارات محاسبة قطر الدوحة,20
+SA,fashion,clothing fashion shop online Riyadh Saudi Arabia,20
+SA,fashion,ملابس تسوق اون لاين السعودية الرياض,20
+SA,electronics,electronics laptops store buy online Riyadh Saudi Arabia,20
+SA,electronics,متجر لابتوب الكترونيات السعودية الرياض,20
+SA,home,furniture home decor online store Riyadh Saudi Arabia,20
+SA,home,متجر اثاث منزلي السعودية الرياض,20
+SA,beauty,perfume cosmetics store buy online Riyadh Saudi Arabia,20
+SA,beauty,متجر عطور وتجميل السعودية الرياض,20
+SA,food,restaurant order food delivery online Riyadh Saudi Arabia,20
+SA,food,مطعم طلب وجبات اون لاين السعودية الرياض,18
+SA,grocery,supermarket grocery shop online delivery Riyadh Saudi Arabia,20
+SA,grocery,سوبرماركت توصيل البقالة السعودية الرياض,20
+SA,health,dental clinic book appointment Riyadh Saudi Arabia,20
+SA,health,عيادة اسنان حجز موعد السعودية الرياض,17
+SA,property,real estate agency properties for sale Riyadh Saudi Arabia,20
+SA,property,شركة عقارات للبيع السعودية الرياض,20
+SA,auto,car dealership showroom new cars Riyadh Saudi Arabia,16
+SA,auto,معرض سيارات للبيع السعودية الرياض,16
+SA,services,business consulting accounting firm contact Riyadh Saudi Arabia,20
+SA,services,شركة استشارات محاسبة السعودية الرياض,20
