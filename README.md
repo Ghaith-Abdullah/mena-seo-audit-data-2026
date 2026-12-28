@@ -1,3 +1,7 @@
+# MENA technical SEO studies
+
+[December 2026 UAE mobile study](uae-mobile/README.md) covers 171 pages across four industries. The June agency dataset below remains a separate study.
+
 # June 2026 MENA & GCC SEO Agency Technical Audit Dataset
 
 This repository contains the raw, unedited JSON data from the comprehensive technical and Agentic Browsing (LLM) audit of the top-ranking SEO agencies and experts in the Middle East, MENA, and GCC regions.

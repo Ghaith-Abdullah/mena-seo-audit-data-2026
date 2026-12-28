@@ -1,0 +1,431 @@
+id,industry,query,position,host,selection,reason
+1-001,setup,business setup consultants Dubai UAE mainland company formation,1,businessetup.com,attempt,
+1-002,setup,business setup consultants Dubai UAE mainland company formation,2,farahatco.net,attempt,
+1-003,setup,business setup consultants Dubai UAE mainland company formation,3,ehmc.ae,attempt,
+1-004,setup,business setup consultants Dubai UAE mainland company formation,4,makca.co,attempt,
+1-005,setup,business setup consultants Dubai UAE mainland company formation,5,gbsei.com,attempt,
+1-006,setup,business setup consultants Dubai UAE mainland company formation,6,bizex.ae,attempt,
+1-007,setup,business setup consultants Dubai UAE mainland company formation,7,beaconarabia.com,attempt,
+1-008,setup,business setup consultants Dubai UAE mainland company formation,8,apexconsultants.ae,attempt,
+1-009,setup,business setup consultants Dubai UAE mainland company formation,9,jbconsultants.ae,attempt,
+1-010,setup,business setup consultants Dubai UAE mainland company formation,10,firstideasetup.com,attempt,
+1-011,setup,Abu Dhabi business setup services company formation consultant UAE,1,admauae.com,attempt,
+1-012,setup,Abu Dhabi business setup services company formation consultant UAE,2,altawakkal.ae,attempt,
+1-013,setup,Abu Dhabi business setup services company formation consultant UAE,3,alkabban.com,attempt,
+1-014,setup,Abu Dhabi business setup services company formation consultant UAE,4,sovereigngroup.com,attempt,
+1-015,setup,Abu Dhabi business setup services company formation consultant UAE,5,prohubabudhabi.com,attempt,
+1-016,setup,Abu Dhabi business setup services company formation consultant UAE,6,bseven.ae,attempt,
+1-017,setup,Abu Dhabi business setup services company formation consultant UAE,7,fixglobal.ae,attempt,
+1-018,setup,Abu Dhabi business setup services company formation consultant UAE,8,rkdcs.com,attempt,
+1-019,setup,Abu Dhabi business setup services company formation consultant UAE,9,prohubdubai.com,attempt,
+1-020,setup,Abu Dhabi business setup services company formation consultant UAE,10,nathanhr.com,attempt,
+1-021,setup,business setup Sharjah free zone trade licence consulting services,1,oncount.com,attempt,
+1-022,setup,business setup Sharjah free zone trade licence consulting services,2,emarzobc.com,attempt,
+1-023,setup,business setup Sharjah free zone trade licence consulting services,3,sharjahfreezonecompany.com,attempt,
+1-024,setup,business setup Sharjah free zone trade licence consulting services,4,sanadkouae.com,attempt,
+1-025,setup,business setup Sharjah free zone trade licence consulting services,5,spcfz.ae,screened out,free zone authority
+1-026,setup,business setup Sharjah free zone trade licence consulting services,6,rkdcs.com,repeat,
+1-027,setup,business setup Sharjah free zone trade licence consulting services,7,b2bgcuae.com,attempt,
+1-028,setup,business setup Sharjah free zone trade licence consulting services,8,doctrust.ae,attempt,
+1-029,setup,business setup Sharjah free zone trade licence consulting services,9,amersharjah.ae,attempt,
+1-030,setup,business setup Sharjah free zone trade licence consulting services,10,rkdcs.com,repeat,
+1-031,setup,Dubai UAE company formation packages cost free zone business setup specialists,1,arabiangroup.ae,attempt,
+1-032,setup,Dubai UAE company formation packages cost free zone business setup specialists,2,dubiz.ae,attempt,
+1-033,setup,Dubai UAE company formation packages cost free zone business setup specialists,3,dhanguard.com,attempt,
+1-034,setup,Dubai UAE company formation packages cost free zone business setup specialists,4,makemyfirm.ae,attempt,
+1-035,setup,Dubai UAE company formation packages cost free zone business setup specialists,5,helensons.ae,attempt,
+1-036,setup,Dubai UAE company formation packages cost free zone business setup specialists,6,startright.ae,attempt,
+1-037,setup,Dubai UAE company formation packages cost free zone business setup specialists,7,hagroup.ae,attempt,
+1-038,setup,Dubai UAE company formation packages cost free zone business setup specialists,8,firstideaconsultant.ae,attempt,
+1-039,setup,Dubai UAE company formation packages cost free zone business setup specialists,9,elevateauditing.com,attempt,
+1-040,setup,Dubai UAE company formation packages cost free zone business setup specialists,10,shamilservices.ae,attempt,
+1-041,setup,business setup in Ras Al Khaimah company registration consultants UAE,1,firststeprak.com,attempt,
+1-042,setup,business setup in Ras Al Khaimah company registration consultants UAE,2,shamalbusinessmenservices.com,attempt,
+1-043,setup,business setup in Ras Al Khaimah company registration consultants UAE,3,holisticsolutionsuae.com,attempt,
+1-044,setup,business setup in Ras Al Khaimah company registration consultants UAE,4,alkabban.com,repeat,
+1-045,setup,business setup in Ras Al Khaimah company registration consultants UAE,5,ameratcenter.com,attempt,
+1-046,setup,business setup in Ras Al Khaimah company registration consultants UAE,6,dcciinfo.com,screened out,directory
+1-047,setup,business setup in Ras Al Khaimah company registration consultants UAE,7,ebzone.ae,attempt,
+1-048,setup,business setup in Ras Al Khaimah company registration consultants UAE,8,rak.ae,screened out,government
+1-049,setup,business setup in Ras Al Khaimah company registration consultants UAE,9,rakez.com,screened out,free zone authority
+1-050,setup,business setup in Ras Al Khaimah company registration consultants UAE,10,rakez.com,screened out,free zone authority
+1-051,setup,Ajman business setup consultant company formation licence services,1,tawseelbms.com,attempt,
+1-052,setup,Ajman business setup consultant company formation licence services,2,bizandviz.com,attempt,
+1-053,setup,Ajman business setup consultant company formation licence services,3,siriconsultants.ae,attempt,
+1-054,setup,Ajman business setup consultant company formation licence services,4,onestopsolutions.ae,attempt,
+1-055,setup,Ajman business setup consultant company formation licence services,5,atifbiz-consultancy.com,attempt,
+1-056,setup,Ajman business setup consultant company formation licence services,6,bizandviz.com,repeat,
+1-057,setup,Ajman business setup consultant company formation licence services,7,rkdcs.com,repeat,
+1-058,setup,Ajman business setup consultant company formation licence services,8,akglobalpartners.com,attempt,
+1-059,setup,Ajman business setup consultant company formation licence services,9,bizandviz.com,repeat,
+1-060,setup,Ajman business setup consultant company formation licence services,10,amdbs.ae,attempt,
+1-061,setup,UAE offshore company formation Dubai consultants register business,1,jbconsultants.ae,repeat,
+1-062,setup,UAE offshore company formation Dubai consultants register business,2,avantex.ae,attempt,
+1-063,setup,UAE offshore company formation Dubai consultants register business,3,gbsei.com,repeat,
+1-064,setup,UAE offshore company formation Dubai consultants register business,4,elysianuae.com,attempt,
+1-065,setup,UAE offshore company formation Dubai consultants register business,5,nkr.ae,attempt,
+1-066,setup,UAE offshore company formation Dubai consultants register business,6,consultkumar.com,attempt,
+1-067,setup,UAE offshore company formation Dubai consultants register business,7,helensons.ae,repeat,
+1-068,setup,UAE offshore company formation Dubai consultants register business,8,businessetup.com,repeat,
+1-069,setup,UAE offshore company formation Dubai consultants register business,9,emiracle.ae,attempt,
+1-070,setup,UAE offshore company formation Dubai consultants register business,10,ehmc.ae,repeat,
+1-071,setup,Dubai mainland business licence PRO services setup consultants UAE,1,dubaidet.gov.ae,screened out,government
+1-072,setup,Dubai mainland business licence PRO services setup consultants UAE,2,businessetup.com,repeat,
+1-073,setup,Dubai mainland business licence PRO services setup consultants UAE,3,businessetup.com,repeat,
+1-074,setup,Dubai mainland business licence PRO services setup consultants UAE,4,globalskypro.com,attempt,
+1-075,setup,Dubai mainland business licence PRO services setup consultants UAE,5,proxpat.com,attempt,
+1-076,setup,Dubai mainland business licence PRO services setup consultants UAE,6,grantthornton.ae,screened out,PDF
+1-077,setup,Dubai mainland business licence PRO services setup consultants UAE,7,nexorabizz.com,attempt,
+1-078,setup,Dubai mainland business licence PRO services setup consultants UAE,8,bizvibez.com,attempt,
+1-079,setup,Dubai mainland business licence PRO services setup consultants UAE,9,lynxpartners.ae,screened out,PDF
+1-080,setup,Dubai mainland business licence PRO services setup consultants UAE,10,businessconsultant.ae,attempt,
+1-081,property,Dubai UAE real estate agency property for sale villas apartments,1,propertyfinder.ae,screened out,listing portal
+1-082,property,Dubai UAE real estate agency property for sale villas apartments,2,providentestate.com,attempt,
+1-083,property,Dubai UAE real estate agency property for sale villas apartments,3,ninestarproperties.ae,attempt,
+1-084,property,Dubai UAE real estate agency property for sale villas apartments,4,mayors.ae,attempt,
+1-085,property,Dubai UAE real estate agency property for sale villas apartments,5,binayah.com,attempt,
+1-086,property,Dubai UAE real estate agency property for sale villas apartments,6,propertyfinder.ae,screened out,listing portal
+1-087,property,Dubai UAE real estate agency property for sale villas apartments,7,whitewill.ae,attempt,
+1-088,property,Dubai UAE real estate agency property for sale villas apartments,8,drivenproperties.com,attempt,
+1-089,property,Dubai UAE real estate agency property for sale villas apartments,9,fpproperty.com,attempt,
+1-090,property,Dubai UAE real estate agency property for sale villas apartments,10,mhg.ae,attempt,
+1-091,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,1,propertyfinder.ae,screened out,listing portal
+1-092,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,2,lavenderuae.com,attempt,
+1-093,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,3,propertyfinder.ae,screened out,listing portal
+1-094,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,4,search.savills.com,attempt,
+1-095,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,5,escadaproperty.com,attempt,
+1-096,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,6,abudhabi.renrealestate.ae,attempt,
+1-097,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,7,zeronerealestate.com,attempt,
+1-098,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,8,search.savills.com,repeat,
+1-099,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,9,capstoneuae.com,attempt,
+1-100,property,Abu Dhabi real estate brokerage properties for sale buy apartments UAE,10,bazarrealestate.ae,attempt,
+1-101,property,Sharjah real estate agency properties for sale UAE broker,1,sharjah.savills.ae,attempt,
+1-102,property,Sharjah real estate agency properties for sale UAE broker,2,retajestate.ae,attempt,
+1-103,property,Sharjah real estate agency properties for sale UAE broker,3,arreat.capital,attempt,
+1-104,property,Sharjah real estate agency properties for sale UAE broker,4,investconsultdxb.com,attempt,
+1-105,property,Sharjah real estate agency properties for sale UAE broker,5,ahmadalshamsirealestate.com,attempt,
+1-106,property,Sharjah real estate agency properties for sale UAE broker,6,propertyfinder.ae,screened out,listing portal
+1-107,property,Sharjah real estate agency properties for sale UAE broker,7,dda-realestate.com,attempt,
+1-108,property,Sharjah real estate agency properties for sale UAE broker,8,almaqyas.com,attempt,
+1-109,property,Sharjah real estate agency properties for sale UAE broker,9,uae.dubizzle.com,screened out,listing portal
+1-110,property,Sharjah real estate agency properties for sale UAE broker,10,osacproperties.com,attempt,
+1-111,property,Ras Al Khaimah residential real estate agency properties for sale broker,1,propertyfinder.ae,screened out,listing portal
+1-112,property,Ras Al Khaimah residential real estate agency properties for sale broker,2,rak.ae,screened out,government
+1-113,property,Ras Al Khaimah residential real estate agency properties for sale broker,3,sultan-property.com,attempt,
+1-114,property,Ras Al Khaimah residential real estate agency properties for sale broker,4,propertyfinder.ae,screened out,listing portal
+1-115,property,Ras Al Khaimah residential real estate agency properties for sale broker,5,propertyfinder.ae,screened out,listing portal
+1-116,property,Ras Al Khaimah residential real estate agency properties for sale broker,6,propertyfinder.ae,screened out,listing portal
+1-117,property,Ras Al Khaimah residential real estate agency properties for sale broker,7,alpha-rak.com,attempt,
+1-118,property,Ras Al Khaimah residential real estate agency properties for sale broker,8,propertyfinder.ae,screened out,listing portal
+1-119,property,Ras Al Khaimah residential real estate agency properties for sale broker,9,vanguardproperty.ae,attempt,
+1-120,property,Ras Al Khaimah residential real estate agency properties for sale broker,10,alpha-rak.com,repeat,
+1-121,property,Dubai off plan Dubai properties real estate broker UAE buy,1,propertyfinder.ae,screened out,listing portal
+1-122,property,Dubai off plan Dubai properties real estate broker UAE buy,2,nnexusinternational.com,attempt,
+1-123,property,Dubai off plan Dubai properties real estate broker UAE buy,3,takweenaldar.ae,attempt,
+1-124,property,Dubai off plan Dubai properties real estate broker UAE buy,4,eliteequities.co,attempt,
+1-125,property,Dubai off plan Dubai properties real estate broker UAE buy,5,unwind-properties.com,attempt,
+1-126,property,Dubai off plan Dubai properties real estate broker UAE buy,6,amberhomes.ae,attempt,
+1-127,property,Dubai off plan Dubai properties real estate broker UAE buy,7,metropolitan.realestate,attempt,
+1-128,property,Dubai off plan Dubai properties real estate broker UAE buy,8,swkpropertiesuae.com,attempt,
+1-129,property,Dubai off plan Dubai properties real estate broker UAE buy,9,dubailand.gov.ae,screened out,government
+1-130,property,Dubai off plan Dubai properties real estate broker UAE buy,10,empirecityuae.com,attempt,
+1-131,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,1,fourseasonsabudhabi.com,attempt,
+1-132,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,2,christiesrealestatedubai.com,attempt,
+1-133,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,3,search.savills.com,repeat,
+1-134,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,4,fourseasonsabudhabi.com,repeat,
+1-135,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,5,search.savills.com,repeat,
+1-136,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,6,ghre.ae,attempt,
+1-137,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,7,fourseasonsresidences.ae,attempt,
+1-138,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,8,royallp.com,attempt,
+1-139,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,9,azcb.co,attempt,
+1-140,property,Abu Dhabi luxury properties villas apartments for sale agency Saadiyat Island,10,search.savills.com,repeat,
+1-141,property,Ajman real estate agency UAE buy apartments properties for sale,1,propertyfinder.ae,screened out,listing portal
+1-142,property,Ajman real estate agency UAE buy apartments properties for sale,2,mkpropertiesajman.com,attempt,
+1-143,property,Ajman real estate agency UAE buy apartments properties for sale,3,alhulmrealestate.com,attempt,
+1-144,property,Ajman real estate agency UAE buy apartments properties for sale,4,alhulmrealestate.com,repeat,
+1-145,property,Ajman real estate agency UAE buy apartments properties for sale,5,propertyfinder.ae,screened out,listing portal
+1-146,property,Ajman real estate agency UAE buy apartments properties for sale,6,futurehomes.ae,attempt,
+1-147,property,Ajman real estate agency UAE buy apartments properties for sale,7,propertyhubrealestate.com,attempt,
+1-148,property,Ajman real estate agency UAE buy apartments properties for sale,8,emadrealestate.com,attempt,
+1-149,property,Ajman real estate agency UAE buy apartments properties for sale,9,amaancapitalproperties.com,attempt,
+1-150,property,Ajman real estate agency UAE buy apartments properties for sale,10,propertyhubrealestate.com,repeat,
+1-151,property,Dubai Marina apartments for sale estate agents UAE listings,1,dubaibrokers.com,screened out,"listing portal, verify if including portals"
+1-152,property,Dubai Marina apartments for sale estate agents UAE listings,2,propertyfinder.ae,screened out,listing portal
+1-153,property,Dubai Marina apartments for sale estate agents UAE listings,3,drivenproperties.com,repeat,
+1-154,property,Dubai Marina apartments for sale estate agents UAE listings,4,propertyfinder.ae,screened out,listing portal
+1-155,property,Dubai Marina apartments for sale estate agents UAE listings,5,propertyfinder.ae,screened out,listing portal
+1-156,property,Dubai Marina apartments for sale estate agents UAE listings,6,propertyfinder.ae,screened out,listing portal
+1-157,property,Dubai Marina apartments for sale estate agents UAE listings,7,propertyfinder.ae,screened out,listing portal
+1-158,property,Dubai Marina apartments for sale estate agents UAE listings,8,drivenproperties.com,repeat,
+1-159,property,Dubai Marina apartments for sale estate agents UAE listings,9,propertyfinder.ae,screened out,listing portal
+1-160,property,Dubai Marina apartments for sale estate agents UAE listings,10,propertyfinder.ae,screened out,listing portal
+2-001,crypto,buy and sell crypto in Dubai UAE OTC desk,1,fuze.finance,attempt,
+2-002,crypto,buy and sell crypto in Dubai UAE OTC desk,2,rain.com,attempt,
+2-003,crypto,buy and sell crypto in Dubai UAE OTC desk,3,okx.com,attempt,
+2-004,crypto,buy and sell crypto in Dubai UAE OTC desk,4,falconcryptoexchange.com,attempt,
+2-005,crypto,buy and sell crypto in Dubai UAE OTC desk,5,mb.io,attempt,
+2-006,crypto,buy and sell crypto in Dubai UAE OTC desk,6,mkx.ae,attempt,
+2-007,crypto,buy and sell crypto in Dubai UAE OTC desk,7,fce.global,attempt,
+2-008,crypto,buy and sell crypto in Dubai UAE OTC desk,8,unitedcoin.ae,attempt,
+2-009,crypto,buy and sell crypto in Dubai UAE OTC desk,9,coincashy.com,attempt,
+2-010,crypto,buy and sell crypto in Dubai UAE OTC desk,10,bizidex.com,screened out,directory or comparison listing
+2-011,crypto,buy and sell crypto in Dubai UAE OTC desk,11,burjx.com,attempt,
+2-012,crypto,buy and sell crypto in Dubai UAE OTC desk,12,dubaiotc.net,attempt,
+2-013,crypto,buy and sell crypto in Dubai UAE OTC desk,13,dubaiotc.net,repeat,
+2-014,crypto,buy and sell crypto in Dubai UAE OTC desk,14,multibankgroup.com,screened out,PDF
+2-015,crypto,buy and sell crypto in Dubai UAE OTC desk,15,contentdelivery.mashreqbank.com,screened out,PDF
+2-016,crypto,crypto exchange UAE buy bitcoin AED bank transfer,1,kucoin.com,screened out,"help, tutorial or editorial content"
+2-017,crypto,crypto exchange UAE buy bitcoin AED bank transfer,2,rakbank.ae,attempt,
+2-018,crypto,crypto exchange UAE buy bitcoin AED bank transfer,3,rakbank.ae,repeat,
+2-019,crypto,crypto exchange UAE buy bitcoin AED bank transfer,4,rakbank.ae,repeat,
+2-020,crypto,crypto exchange UAE buy bitcoin AED bank transfer,5,okx.com,repeat,
+2-021,crypto,crypto exchange UAE buy bitcoin AED bank transfer,6,rakbank.ae,repeat,
+2-022,crypto,crypto exchange UAE buy bitcoin AED bank transfer,7,binance.com,attempt,
+2-023,crypto,crypto exchange UAE buy bitcoin AED bank transfer,8,crypto.com,attempt,
+2-024,crypto,crypto exchange UAE buy bitcoin AED bank transfer,9,okx.com,repeat,
+2-025,crypto,crypto exchange UAE buy bitcoin AED bank transfer,10,crypto.com,repeat,
+2-026,crypto,crypto exchange UAE buy bitcoin AED bank transfer,11,okx.com,repeat,
+2-027,crypto,crypto exchange UAE buy bitcoin AED bank transfer,12,mkx.ae,repeat,
+2-028,crypto,crypto exchange UAE buy bitcoin AED bank transfer,13,crypto.com,repeat,
+2-029,crypto,crypto exchange UAE buy bitcoin AED bank transfer,14,okx.com,repeat,
+2-030,crypto,crypto exchange UAE buy bitcoin AED bank transfer,15,rakbank.ae,repeat,
+2-031,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,1,rain.com,repeat,
+2-032,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,2,burjx.com,repeat,
+2-033,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,3,group.hashkey.com,screened out,news or press release
+2-034,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,4,burjx.com,repeat,
+2-035,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,5,rain.com,repeat,
+2-036,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,6,bitcoinsuisse.com,attempt,
+2-037,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,7,tradershub.ae,attempt,
+2-038,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,8,rain.com,repeat,
+2-039,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,9,fce.global,repeat,
+2-040,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,10,fuze.finance,repeat,
+2-041,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,11,mb.io,repeat,
+2-042,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,12,fuze.finance,repeat,
+2-043,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,13,bitoasis.net,attempt,
+2-044,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,14,otc.supply,screened out,no client services
+2-045,crypto,crypto OTC trading Abu Dhabi UAE digital assets broker,15,m2.com,attempt,
+2-046,crypto,buy sell USDT Dubai crypto exchange office UAE,1,unitedcoin.ae,repeat,
+2-047,crypto,buy sell USDT Dubai crypto exchange office UAE,2,mkx.ae,repeat,
+2-048,crypto,buy sell USDT Dubai crypto exchange office UAE,3,binance.com,screened out,news or press release
+2-049,crypto,buy sell USDT Dubai crypto exchange office UAE,4,7tx.ae,attempt,
+2-050,crypto,buy sell USDT Dubai crypto exchange office UAE,5,falconcryptoexchange.com,repeat,
+2-051,crypto,buy sell USDT Dubai crypto exchange office UAE,6,temp.dhs.market,screened out,temporary subdomain
+2-052,crypto,buy sell USDT Dubai crypto exchange office UAE,7,magicpin.com,screened out,directory or comparison listing
+2-053,crypto,buy sell USDT Dubai crypto exchange office UAE,8,findglocal.com,screened out,directory or comparison listing
+2-054,crypto,buy sell USDT Dubai crypto exchange office UAE,9,play.google.com,screened out,app store or messenger
+2-055,crypto,buy sell USDT Dubai crypto exchange office UAE,10,acexchanger.com,attempt,
+2-056,crypto,buy sell USDT Dubai crypto exchange office UAE,11,binance.com,repeat,
+2-057,crypto,buy sell USDT Dubai crypto exchange office UAE,12,cryptoforce.me,attempt,
+2-058,crypto,buy sell USDT Dubai crypto exchange office UAE,13,linkcentre.com,screened out,directory or comparison listing
+2-059,crypto,buy sell USDT Dubai crypto exchange office UAE,14,coin24.io,attempt,
+2-060,crypto,buy sell USDT Dubai crypto exchange office UAE,15,crypto.com,repeat,
+2-061,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,1,okx.com,repeat,
+2-062,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,2,mb.io,repeat,
+2-063,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,3,blog.kraken.com,screened out,news or press release
+2-064,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,4,fce.global,repeat,
+2-065,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,5,group.hashkey.com,screened out,news or press release
+2-066,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,6,rain.com,repeat,
+2-067,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,7,fuze.finance,repeat,
+2-068,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,8,fce.global,repeat,
+2-069,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,9,selinicapital.ae,attempt,
+2-070,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,10,arbeat.io,attempt,
+2-071,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,11,tzeropayments.com,screened out,possible duplicate provider
+2-072,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,12,ookc.com,attempt,
+2-073,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,13,selinicapitaluae.com,screened out,possible duplicate provider
+2-074,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,14,alfardan-q9.io,attempt,
+2-075,crypto,institutional cryptocurrency OTC desk Dubai UAE trading platform,15,bitoasis.net,repeat,
+2-076,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,1,vara.ae,screened out,regulator
+2-077,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,2,scintillanetwork.com,attempt,
+2-078,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,3,fuze.finance,repeat,
+2-079,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,4,fce.global,repeat,
+2-080,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,5,blog.kraken.com,screened out,news or press release
+2-081,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,6,meridian-otc.com,attempt,
+2-082,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,7,vara.ae,screened out,regulator
+2-083,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,8,okx.com,screened out,"help, tutorial or editorial content"
+2-084,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,9,global.hashkey.com,attempt,
+2-085,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,10,mkx.ae,repeat,
+2-086,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,11,fuze.finance,repeat,
+2-087,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,12,vara.ae,screened out,regulator
+2-088,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,13,mb.io,repeat,
+2-089,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,14,global.hashkey.com,repeat,
+2-090,crypto,UAE licensed virtual asset broker dealer cryptocurrency exchange Dubai OTC desk,15,fce.global,repeat,
+2-091,luxury,pre owned luxury watches Dubai UAE buy Rolex,1,chrono-group.ae,attempt,
+2-092,luxury,pre owned luxury watches Dubai UAE buy Rolex,2,chrono-group.ae,repeat,
+2-093,luxury,pre owned luxury watches Dubai UAE buy Rolex,3,bramleysluxury.com,attempt,
+2-094,luxury,pre owned luxury watches Dubai UAE buy Rolex,4,thewatchmeister.com,attempt,
+2-095,luxury,pre owned luxury watches Dubai UAE buy Rolex,5,thestore.ae,attempt,
+2-096,luxury,pre owned luxury watches Dubai UAE buy Rolex,6,bramleysluxury.com,repeat,
+2-097,luxury,pre owned luxury watches Dubai UAE buy Rolex,7,bigmoewatches.com,attempt,
+2-098,luxury,pre owned luxury watches Dubai UAE buy Rolex,8,omarstimepieces.com,attempt,
+2-099,luxury,pre owned luxury watches Dubai UAE buy Rolex,9,libascollective.com,attempt,
+2-100,luxury,pre owned luxury watches Dubai UAE buy Rolex,10,luxurysouq.com,attempt,
+2-101,luxury,pre owned luxury watches Dubai UAE buy Rolex,11,bramleysluxury.com,repeat,
+2-102,luxury,pre owned luxury watches Dubai UAE buy Rolex,12,preownedwatches.ae,attempt,
+2-103,luxury,pre owned luxury watches Dubai UAE buy Rolex,13,libascollective.com,repeat,
+2-104,luxury,pre owned luxury watches Dubai UAE buy Rolex,14,omarstimepieces.com,repeat,
+2-105,luxury,pre owned luxury watches Dubai UAE buy Rolex,15,bramleysluxury.com,repeat,
+2-106,luxury,buy luxury watches Abu Dhabi UAE dealer watches,1,mrkhoory.com,attempt,
+2-107,luxury,buy luxury watches Abu Dhabi UAE dealer watches,2,alainmall.net,screened out,directory or comparison listing
+2-108,luxury,buy luxury watches Abu Dhabi UAE dealer watches,3,wtcad.ae,screened out,directory or comparison listing
+2-109,luxury,buy luxury watches Abu Dhabi UAE dealer watches,4,rolex.com,attempt,
+2-110,luxury,buy luxury watches Abu Dhabi UAE dealer watches,5,avenueatetihadtowers.ae,screened out,directory or comparison listing
+2-111,luxury,buy luxury watches Abu Dhabi UAE dealer watches,6,baume-et-mercier.com,attempt,
+2-112,luxury,buy luxury watches Abu Dhabi UAE dealer watches,7,rolex.com,repeat,
+2-113,luxury,buy luxury watches Abu Dhabi UAE dealer watches,8,marinamall.ae,screened out,directory or comparison listing
+2-114,luxury,buy luxury watches Abu Dhabi UAE dealer watches,9,rolex.com,repeat,
+2-115,luxury,buy luxury watches Abu Dhabi UAE dealer watches,10,rolex.mrkhoory.com,attempt,
+2-116,luxury,buy luxury watches Abu Dhabi UAE dealer watches,11,harti.ae,attempt,
+2-117,luxury,buy luxury watches Abu Dhabi UAE dealer watches,12,longines.com,attempt,
+2-118,luxury,buy luxury watches Abu Dhabi UAE dealer watches,13,europeanjewellery.net,attempt,
+2-119,luxury,buy luxury watches Abu Dhabi UAE dealer watches,14,chopard.com,attempt,
+2-120,luxury,buy luxury watches Abu Dhabi UAE dealer watches,15,mrkhoory.com,screened out,PDF
+2-121,luxury,used supercars for sale Dubai UAE luxury car showroom,1,gccsupermotors.ae,attempt,
+2-122,luxury,used supercars for sale Dubai UAE luxury car showroom,2,autodealsuae.com,attempt,
+2-123,luxury,used supercars for sale Dubai UAE luxury car showroom,3,autodealsuae.com,repeat,
+2-124,luxury,used supercars for sale Dubai UAE luxury car showroom,4,gccsupermotors.ae,repeat,
+2-125,luxury,used supercars for sale Dubai UAE luxury car showroom,5,zeusmotors.ae,attempt,
+2-126,luxury,used supercars for sale Dubai UAE luxury car showroom,6,veranomotors.ae,attempt,
+2-127,luxury,used supercars for sale Dubai UAE luxury car showroom,7,exoticcars.ae,attempt,
+2-128,luxury,used supercars for sale Dubai UAE luxury car showroom,8,houseofcars.ae,attempt,
+2-129,luxury,used supercars for sale Dubai UAE luxury car showroom,9,lus.so,attempt,
+2-130,luxury,used supercars for sale Dubai UAE luxury car showroom,10,dubai.dubizzle.com,attempt,
+2-131,luxury,used supercars for sale Dubai UAE luxury car showroom,11,autodealsuae.com,repeat,
+2-132,luxury,used supercars for sale Dubai UAE luxury car showroom,12,auto.ae,attempt,
+2-133,luxury,used supercars for sale Dubai UAE luxury car showroom,13,lus.so,repeat,
+2-134,luxury,used supercars for sale Dubai UAE luxury car showroom,14,luxurypulse.com,attempt,
+2-135,luxury,used supercars for sale Dubai UAE luxury car showroom,15,dubicars.com,attempt,
+2-136,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,1,adamaspreowned.com,attempt,
+2-137,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,2,bestthings.ae,screened out,directory or comparison listing
+2-138,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,3,citysearch.ae,screened out,directory or comparison listing
+2-139,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,4,premier-motors.ae,attempt,
+2-140,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,5,altayermotors.com,attempt,
+2-141,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,6,abudhabi-sothebysrealty.ae,screened out,"help, tutorial or editorial content"
+2-142,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,7,dubizzle.com,screened out,"help, tutorial or editorial content"
+2-143,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,8,cargaragefinder.ae,screened out,directory or comparison listing
+2-144,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,9,drivex-motors.com,attempt,
+2-145,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,10,auto.ae,repeat,
+2-146,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,11,dubicars.com,repeat,
+2-147,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,12,bestinhood.com,screened out,"help, tutorial or editorial content"
+2-148,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,13,almidanmotors.com,attempt,
+2-149,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,14,drivex-motors.com,repeat,
+2-150,luxury,buy pre owned exotic cars Abu Dhabi UAE dealership,15,arabwheels.ae,screened out,directory or comparison listing
+2-151,luxury,luxury yachts for sale Dubai UAE yacht brokers,1,worthavenueyachts.com,attempt,
+2-152,luxury,luxury yachts for sale Dubai UAE yacht brokers,2,worthavenueyachts.com,repeat,
+2-153,luxury,luxury yachts for sale Dubai UAE yacht brokers,3,sales.jojo-yachts.com,attempt,
+2-154,luxury,luxury yachts for sale Dubai UAE yacht brokers,4,dubriani.com,attempt,
+2-155,luxury,luxury yachts for sale Dubai UAE yacht brokers,5,sales.jojo-yachts.com,repeat,
+2-156,luxury,luxury yachts for sale Dubai UAE yacht brokers,6,balthazaryachting.com,attempt,
+2-157,luxury,luxury yachts for sale Dubai UAE yacht brokers,7,palmlifestyle.ae,attempt,
+2-158,luxury,luxury yachts for sale Dubai UAE yacht brokers,8,imperialyachting.com,attempt,
+2-159,luxury,luxury yachts for sale Dubai UAE yacht brokers,9,jjmarine.ae,attempt,
+2-160,luxury,luxury yachts for sale Dubai UAE yacht brokers,10,eliterentalsdubai.com,attempt,
+2-161,luxury,luxury yachts for sale Dubai UAE yacht brokers,11,marcusyachting.com,attempt,
+2-162,luxury,luxury yachts for sale Dubai UAE yacht brokers,12,marcusyachting.com,repeat,
+2-163,luxury,luxury yachts for sale Dubai UAE yacht brokers,13,yachts1.com,attempt,
+2-164,luxury,luxury yachts for sale Dubai UAE yacht brokers,14,theyachtportal.com,attempt,
+2-165,luxury,luxury yachts for sale Dubai UAE yacht brokers,15,sales.maxoel.com,attempt,
+2-166,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,1,yachtbrokerae.com,attempt,
+2-167,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,2,yachtbrokerae.com,repeat,
+2-168,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,3,yachtbrokerae.com,repeat,
+2-169,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,4,walidiayachts.com,attempt,
+2-170,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,5,royalyachting.ae,attempt,
+2-171,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,6,yachtbrokerae.com,repeat,
+2-172,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,7,autoyas.com,screened out,directory or comparison listing
+2-173,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,8,butinahcharters.com,attempt,
+2-174,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,9,royalyachting.ae,repeat,
+2-175,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,10,oceanworldgroup.com,attempt,
+2-176,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,11,ojmyachts.com,attempt,
+2-177,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,12,yachtbrokerae.com,repeat,
+2-178,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,13,yachtbrokerae.com,repeat,
+2-179,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,14,boatstrade.ae,attempt,
+2-180,luxury,buy motor yachts Abu Dhabi UAE yacht sales dealer,15,yachtbrokerae.com,repeat,
+2-181,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,1,falconcryptoexchange.com,repeat,
+2-182,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,2,sandryprivate.com,attempt,
+2-183,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,3,dubai-usdt.com,attempt,
+2-184,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,4,sandryprivate.com,repeat,
+2-185,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,5,7tx.ae,repeat,
+2-186,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,6,sellusdtindubai.com,attempt,
+2-187,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,7,7tx.ae,repeat,
+2-188,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,8,aedbitswp.com,attempt,
+2-189,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,9,okx.com,screened out,"help, tutorial or editorial content"
+2-190,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,10,iwgt.ae,attempt,
+2-191,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,11,sellusdtindubai.com,repeat,
+2-192,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,12,dubai-usdt.com,repeat,
+2-193,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,13,casa-exchange.com,attempt,
+2-194,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,14,iwgt.ae,repeat,
+2-195,crypto,شراء وبيع العملات الرقمية في دبي مكتب تحويل USDT بالدرهم,15,x.xmail.ae,screened out,"help, tutorial or editorial content"
+2-196,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,1,transferconnex.ae,attempt,
+2-197,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,2,unitedcoin.ae,repeat,
+2-198,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,3,cryptonite.ae,screened out,"help, tutorial or editorial content"
+2-199,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,4,dxblocal.ae,screened out,directory or comparison listing
+2-200,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,5,rakbank.ae,repeat,
+2-201,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,6,rakbank.ae,repeat,
+2-202,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,7,dubailocal.ae,screened out,directory or comparison listing
+2-203,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,8,dubailocal.ae,screened out,directory or comparison listing
+2-204,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,9,iwgt.ae,screened out,"help, tutorial or editorial content"
+2-205,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,10,topmost.ae,screened out,directory or comparison listing
+2-206,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,11,mkx.ae,repeat,
+2-207,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,12,bitcoiners.ae,screened out,"help, tutorial or editorial content"
+2-208,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,13,altcoin.ae,screened out,unclear direct service or B2B software
+2-209,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,14,nexusio.ae,screened out,unclear direct service or B2B software
+2-210,crypto,crypto OTC desk UAE Dubai sell bitcoin AED in person site:ae,15,mkx.ae,repeat,
+2-211,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,1,rakbank.ae,repeat,
+2-212,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,2,rakbank.ae,repeat,
+2-213,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,3,rakbank.ae,repeat,
+2-214,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,4,rakbank.ae,repeat,
+2-215,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,5,vara.ae,screened out,regulator
+2-216,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,6,rakbank.ae,repeat,
+2-217,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,7,7tx.ae,repeat,
+2-218,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,8,vara.ae,screened out,regulator
+2-219,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,9,rakbank.ae,repeat,
+2-220,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,10,mkx.ae,repeat,
+2-221,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,11,mkx.ae,repeat,
+2-222,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,12,vara.ae,screened out,regulator
+2-223,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,13,vara.ae,screened out,regulator
+2-224,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,14,unitedcoin.ae,repeat,
+2-225,crypto,crypto exchange Dubai UAE digital asset trading AED platform site:ae,15,bitgo.ae,attempt,
+2-226,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,1,awx.pro,screened out,"help, tutorial or editorial content"
+2-227,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,2,primeex.io,attempt,
+2-228,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,3,charex.ru,attempt,
+2-229,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,4,t.me,screened out,app store or messenger
+2-230,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,5,1tab.co,attempt,
+2-231,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,6,t.me,screened out,app store or messenger
+2-232,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,7,planetxchange.space,attempt,
+2-233,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,8,sandryprivate.com,repeat,
+2-234,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,9,t.me,screened out,app store or messenger
+2-235,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,10,telegram.me,screened out,app store or messenger
+2-236,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,11,acexchanger.com,repeat,
+2-237,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,12,u2c.exchange,attempt,
+2-238,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,13,bestchange.ru,screened out,directory or comparison listing
+2-239,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,14,24coin.io,screened out,possible duplicate provider
+2-240,crypto,крипто обменник в Дубае обмен USDT на дирхамы Дубай офис,15,cryptoforce.me,repeat,
+2-241,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,1,crypto.com,repeat,
+2-242,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,2,crypto.com,repeat,
+2-243,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,3,rakbank.ae,repeat,
+2-244,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,4,rakbank.ae,repeat,
+2-245,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,5,rakbank.ae,repeat,
+2-246,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,6,rakbank.ae,repeat,
+2-247,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,7,bybit.com,screened out,news or press release
+2-248,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,8,bybit.com,screened out,news or press release
+2-249,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,9,crypto.com,repeat,
+2-250,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,10,crypto.com,repeat,
+2-251,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,11,mkx.ae,repeat,
+2-252,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,12,rakbank.ae,repeat,
+2-253,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,13,gate.com,screened out,"help, tutorial or editorial content"
+2-254,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,14,play.google.com,screened out,app store or messenger
+2-255,crypto,Dubai cryptocurrency exchange platform buy bitcoin UAE AED crypto broker AED deposit website,15,okx.com,screened out,"help, tutorial or editorial content"
+2-256,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,1,mb.io,repeat,
+2-257,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,2,okx.com,repeat,
+2-258,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,3,group.hashkey.com,screened out,news or press release
+2-259,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,4,fuze.finance,repeat,
+2-260,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,5,fce.global,repeat,
+2-261,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,6,fce.global,repeat,
+2-262,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,7,tzeropayments.com,screened out,possible duplicate provider
+2-263,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,8,bitoasis.net,repeat,
+2-264,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,9,rain.com,repeat,
+2-265,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,10,fuze.finance,repeat,
+2-266,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,11,bitgo.com,screened out,possible duplicate provider
+2-267,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,12,arbeat.io,repeat,
+2-268,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,13,bitcoinsuisse.com,repeat,
+2-269,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,14,payward.com,screened out,news or press release
+2-270,crypto,UAE digital assets OTC crypto broker liquidity Dubai crypto trading desk UAE digital assets institutional ADGM virtual assets buy sell crypto,15,okx.com,screened out,"help, tutorial or editorial content"
