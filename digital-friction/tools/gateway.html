@@ -1,1 +1,114 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Payment gateway break-even</title><style>body{margin:5vh auto;max-width:640px;padding:1em;background:#102034;color:#fff;font:18px/1.5 system-ui}label{display:flex;justify-content:space-between;align-items:center;gap:1em;border-bottom:1px solid #395066;padding:.6em 0}input,button{padding:.45em;font:inherit;width:6em;border:0;border-radius:6px}output{display:block;color:#64efce;font-size:1.5em;margin-top:1em}small{letter-spacing:2px;color:#64efce}</style><small>DYNAMIC ORD / DECISION TOOLS</small><h1>Payment gateway break-even</h1><p>Example values only. Keep all amounts in one currency. Calculations stay on this device.</p><form><label>Monthly fixed cost including setup allocation<input type=number required min=0 step=any value="90"></label><label>Average order value<input type=number required min=0 step=any value="50"></label><label>Gateway fee (%)<input type=number required min=0 step=any value="2.5"></label><label>Fee per charge<input type=number required min=0 step=any value="0.25"></label><label>Contribution per extra paid order before fees<input type=number required min=0 step=any value="12"></label><label>Existing orders moving to card<input type=number required min=0 step=any value="100"></label><label>Cash handling saved per switched order<input type=number required min=0 step=any value="0.5"></label><output aria-live=polite></output><p id=detail></p><button type=reset>Reset</button></form><p>Assume equal fulfilment and returns across routes. Include payout, reversal and collection differences in your costs. If net contribution is zero or negative, extra sales cannot cover a shortfall.</p><script>const form=document.querySelector('form'),show=(s,t)=>{document.querySelector('output').textContent=s;document.querySelector('#detail').textContent=t};function update(){if(!form.checkValidity())return show('Fill every field with a nonnegative number','');const [a,b,c,d,e,f,g]=Array.from(form.querySelectorAll('input'),x=>x.valueAsNumber);const fee=b*c/100+d,net=e-fee,cost=a+f*(fee-g);show(net<=0?'No positive contribution per extra order':Math.max(0,Math.ceil(cost/net))+' extra orders per month', 'Fee per charge '+fee.toFixed(2)+' · Net monthly cost before extra sales '+cost.toFixed(2))}form.oninput=update;form.onreset=()=>setTimeout(update);form.onsubmit=e=>e.preventDefault();update()</script></html>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment gateway break-even</title>
+<style>
+  body { margin: 5vh auto; max-width: 640px; padding: 1em; background: #102034; color: #fff; font: 18px/1.5 system-ui; }
+  label { display: flex; justify-content: space-between; align-items: center; gap: 1em; border-bottom: 1px solid #395066; padding: .6em 0; }
+  input, select, button { padding: .45em; font: inherit; border: 0; border-radius: 6px; }
+  input { width: 6em; }
+  select { width: min(100%, 24em); }
+  label[for="fee-preset"] { display: block; border: 0; }
+  output { display: block; color: #64efce; font-size: 1.5em; margin-top: 1em; }
+  small { letter-spacing: 2px; color: #64efce; }
+  a { color: #64efce; }
+  #preset-note { margin: .5em 0 1em; }
+</style>
+<small>DYNAMIC ORD / DECISION TOOLS</small>
+<h1>Payment gateway break-even</h1>
+<p>Keep all amounts in one currency. Calculations stay on this device.</p>
+<form>
+  <label for="fee-preset">Fee preset</label>
+  <select id="fee-preset" aria-describedby="preset-note">
+    <option value="example" selected>Original illustrative fees</option>
+    <option value="local">MyMonty · Local cards (USD)</option>
+    <option value="international">MyMonty · International cards (USD)</option>
+    <option value="wallet">MyMonty · Supported wallet (USD)</option>
+    <option value="mixed">MyMonty · Illustrative payment mix (USD)</option>
+    <option value="custom" disabled>Custom fees</option>
+  </select>
+  <p id="preset-note" aria-live="polite">The original fees and merchant inputs are illustrative.</p>
+  <label>Monthly fixed cost including setup allocation<input name="fixedCost" type="number" required min="0" step="any" value="90"></label>
+  <label>Average order value<input name="orderValue" type="number" required min="0" step="any" value="50"></label>
+  <label>Gateway fee (%)<input name="rate" type="number" required min="0" step="any" value="2.5"></label>
+  <label>Fee per charge<input name="flatFee" type="number" required min="0" step="any" value="0.25"></label>
+  <label>Contribution per extra paid order before fees<input name="contribution" type="number" required min="0" step="any" value="12"></label>
+  <label>Existing orders switching to online payment<input name="switchedOrders" type="number" required min="0" step="any" value="100"></label>
+  <label>Cash handling saved per switched order<input name="cashSavings" type="number" required min="0" step="any" value="0.5"></label>
+  <output aria-live="polite"></output>
+  <p id="detail"></p>
+  <button type="reset">Reset</button>
+</form>
+<h2>MyMonty preset assumptions</h2>
+<p>MyMonty lists a $150 setup fee and $35 monthly maintenance per domain, plus $0.30 per transaction alongside its percentage fees. The presets allocate setup over 12 months for one domain ($47.50 monthly fixed cost) and assume USD settlement to MyMonty Business. Bank payouts can carry acquiring-bank charges. Figures checked December 30, 2026. <a href="https://mymonty.com.lb/kfs/Payment-Gateway-KFS.pdf#page=1">MyMonty Key Facts Statement</a></p>
+<p>The calculator applies one fee to both switched and extra orders. Assume equal fulfilment and returns across routes. Include any taxes, payout costs, reversals and collection differences in your inputs. If net contribution is zero or negative, extra sales cannot cover a shortfall.</p>
+<script>
+  const form = document.querySelector('form');
+  const preset = document.querySelector('#fee-preset');
+  const presetNote = document.querySelector('#preset-note');
+  const output = document.querySelector('output');
+  const detail = document.querySelector('#detail');
+  const { fixedCost, orderValue, rate, flatFee, contribution, switchedOrders, cashSavings } = form.elements;
+
+  const baselineNote = presetNote.textContent;
+  const myMontyNote = 'Uses the published payment rate and the setup allocation below. Order and cash savings inputs are editable.';
+  const myMontyRates = { local: 2, international: 3.5, wallet: 1.5 };
+  const mixedRate = myMontyRates.local * .70 + myMontyRates.international * .20 + myMontyRates.wallet * .10;
+  const myMontyFixedCost = 35 + 150 / 12;
+  const myMontyFlatFee = .30;
+
+  function update() {
+    if (!form.checkValidity()) {
+      output.textContent = 'Fill every field with a nonnegative number';
+      detail.textContent = '';
+      return;
+    }
+
+    const fee = orderValue.valueAsNumber * rate.valueAsNumber / 100 + flatFee.valueAsNumber;
+    const net = contribution.valueAsNumber - fee;
+    const cost = fixedCost.valueAsNumber + switchedOrders.valueAsNumber * (fee - cashSavings.valueAsNumber);
+    output.textContent = net <= 0
+      ? 'No positive contribution per extra order'
+      : Math.max(0, Math.ceil(cost / net)) + ' extra orders per month';
+    detail.textContent = 'Fee per charge ' + fee.toFixed(2) + ' · Net monthly cost before extra sales ' + cost.toFixed(2);
+  }
+
+  preset.addEventListener('change', () => {
+    const choice = preset.value;
+    if (choice === 'example') {
+      fixedCost.value = fixedCost.defaultValue;
+      rate.value = rate.defaultValue;
+      flatFee.value = flatFee.defaultValue;
+      presetNote.textContent = baselineNote;
+    } else {
+      fixedCost.valueAsNumber = myMontyFixedCost;
+      rate.valueAsNumber = choice === 'mixed' ? mixedRate : myMontyRates[choice];
+      flatFee.valueAsNumber = myMontyFlatFee;
+      presetNote.textContent = choice === 'mixed'
+        ? 'Uses a 2.25% blended rate from an assumed mix of 70% local cards, 20% international cards and 10% supported wallet by payment value.'
+        : myMontyNote;
+    }
+    update();
+  });
+
+  form.addEventListener('input', event => {
+    if (event.target === preset) return;
+    if ([fixedCost, rate, flatFee].includes(event.target)) {
+      preset.value = 'custom';
+      presetNote.textContent = 'Uses the fee inputs you entered.';
+    }
+    update();
+  });
+
+  form.addEventListener('reset', () => {
+    setTimeout(() => {
+      presetNote.textContent = baselineNote;
+      update();
+    });
+  });
+
+  form.addEventListener('submit', event => event.preventDefault());
+  update();
+</script>
+</html>
